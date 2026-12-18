@@ -58,7 +58,7 @@ Si la liste est vide, l'attribut `colspan="4"` fusionne les 4 colonnes sur une s
 
 1. **Étape 1 — Ajouter le bouton d'ajout :** Ouvrez `src/admin/categories/liste-template.php` et vérifiez le lien CSS `../css/admin-style.css`, puis ajoutez l'en-tête avec le bouton vers `form.php` :
 
-```php
+```html
 <div class="entete-formulaire">
     <div>
         <h1 class="titre-page">Gestion des Catégories</h1>
@@ -70,7 +70,7 @@ Si la liste est vide, l'attribut `colspan="4"` fusionne les 4 colonnes sur une s
 
 2. **Étape 2 — Construire le tableau `<table class="table-admin">` :** Ajoutez le tableau juste en dessous en échappant chaque sortie PHP et en reliant le bouton `Éditer` vers `form.php?id=...` :
 
-```php
+```html
 <table class="table-admin">
     <thead>
         <tr>

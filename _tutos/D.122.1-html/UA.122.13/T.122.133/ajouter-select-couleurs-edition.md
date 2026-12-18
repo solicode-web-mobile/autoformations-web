@@ -26,7 +26,7 @@ Compléter `form-template.php` avec une liste déroulante `<select>` pour la cou
 ### 4.1 Liste déroulante `<select>` et option présélectionnée
 La balise `<select>` propose un choix fermé d'options `<option>`. En édition, l'attribut `selected` coche la valeur actuelle issue de la base de données.
 
-```php
+```html
 <select name="statut" required>
     <option value="actif" <?= $statut === 'actif' ? 'selected' : '' ?>>Actif</option>
     <option value="brouillon" <?= $statut === 'brouillon' ? 'selected' : '' ?>>Brouillon</option>
@@ -36,7 +36,7 @@ La balise `<select>` propose un choix fermé d'options `<option>`. En édition, 
 ### 4.2 Un seul gabarit pour créer et modifier
 Tester l'identifiant `$id` permet d'utiliser le même fichier HTML pour l'ajout (`$id` vide) et la mise à jour (`$id` entier).
 
-```php
+```html
 <button type="submit"><?= $id ? 'Mettre à jour' : 'Enregistrer' ?></button>
 ```
 
@@ -44,21 +44,21 @@ Tester l'identifiant `$id` permet d'utiliser le même fichier HTML pour l'ajout 
 
 1. **Étape 1 — Adapter le titre et l'action du formulaire :** Ouvrez `src/admin/categories/form-template.php` et mettez à jour `<title>`, le `<h1>` et l'attribut `action` du `<form>` pour conserver `?id=` en édition :
 
-```php
+```html
 <title><?= $id ? 'Modifier' : 'Ajouter' ?> une Catégorie - Admin Mon Blog</title>
 ```
 
-```php
+```html
 <h1 class="titre-page"><?= $id ? 'Modifier la catégorie' : 'Ajouter une Catégorie' ?></h1>
 ```
 
-```php
+```html
 <form action="form.php<?= $id ? '?id=' . (int)$id : '' ?>" method="POST" class="carte-formulaire">
 ```
 
 2. **Étape 2 — Ajouter le champ `<select>` de couleur :** Juste après le `.groupe-champ` de `nom_categorie`, ajoutez le groupe `couleur_categorie` avec les 6 couleurs autorisées :
 
-```php
+```html
 <div class="groupe-champ">
     <label for="couleur_categorie">Couleur <span class="etoile-obligatoire">*</span></label>
     <select id="couleur_categorie" name="couleur_categorie" class="champ-select" required>
@@ -75,7 +75,7 @@ Tester l'identifiant `$id` permet d'utiliser le même fichier HTML pour l'ajout 
 
 3. **Étape 3 — Adapter le bouton de validation :** Remplacez le libellé fixe du bouton `submit` dans `.pied-formulaire` :
 
-```php
+```html
 <button type="submit" class="bouton-enregistrer">
     <?= $id ? 'Mettre à jour' : 'Enregistrer' ?>
 </button>

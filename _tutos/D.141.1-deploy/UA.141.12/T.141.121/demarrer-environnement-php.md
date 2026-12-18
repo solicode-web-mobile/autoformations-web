@@ -86,7 +86,7 @@ require 'index-template.php';
 
 ### `index-template.php`
 
-```php
+```html
 <!DOCTYPE html>
 <html lang="fr">
 <head>

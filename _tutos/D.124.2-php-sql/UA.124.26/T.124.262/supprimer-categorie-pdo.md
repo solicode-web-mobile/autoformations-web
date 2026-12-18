@@ -58,7 +58,7 @@ if (isset($_GET['supprimer'])) {
 
 2. **Étape 2 — Ajouter le lien `Supprimer` dans `liste-template.php` :** Dans la cellule `.actions-table` de `src/admin/categories/liste-template.php`, ajoutez le lien juste après `Éditer` :
 
-```php
+```html
 <a href="liste.php?supprimer=<?= (int)$cat['id'] ?>" class="bouton-action bouton-supprimer">Supprimer</a>
 ```
 

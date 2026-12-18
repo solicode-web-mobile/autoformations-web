@@ -79,7 +79,7 @@ require 'index-template.php';
 ### 2. Le fichier d'affichage (`index-template.php`)
 Ce fichier reçoit les variables préparées et ne fait que les afficher. Il ne contient **aucune logique métier** (pas de connexion base de données, pas de gros calculs).
 
-```php
+```html
 <!-- index-template.php : PRINCIPALEMENT DU HTML -->
 <!DOCTYPE html>
 <html lang="fr">

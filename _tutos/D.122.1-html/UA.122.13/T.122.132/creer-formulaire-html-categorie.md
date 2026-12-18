@@ -37,7 +37,7 @@ Un formulaire qui crée ou modifie des données en base utilise `method="POST"`.
 ### 4.2 Conserver une saisie sécurisée avec `htmlspecialchars`
 En cas d'erreur de validation ou en mode édition, l'attribut `value` réaffiche la variable PHP passée par `htmlspecialchars(..., ENT_QUOTES, 'UTF-8')`.
 
-```php
+```html
 <input type="text" name="nom" value="<?= htmlspecialchars($nom, ENT_QUOTES, 'UTF-8') ?>">
 ```
 
@@ -47,7 +47,7 @@ En cas d'erreur de validation ou en mode édition, l'attribut `value` réaffiche
 
 2. **Étape 2 — Ajouter l'en-tête et le bloc d'erreur :** Dans `<main class="contenu-page">`, ajoutez le lien de retour vers `liste.php` et l'affichage de `$erreur` :
 
-```php
+```html
 <div class="entete-formulaire">
     <h1 class="titre-page">Ajouter une Catégorie</h1>
     <a href="liste.php" class="bouton-retour">Retour à la liste</a>
@@ -62,7 +62,7 @@ En cas d'erreur de validation ou en mode édition, l'attribut `value` réaffiche
 
 3. **Étape 3 — Créer le formulaire et le champ `nom_categorie` :** Ajoutez juste en dessous la balise `<form>` avec le champ texte obligatoire `nom_categorie` et le bouton d'envoi :
 
-```php
+```html
 <form action="form.php" method="POST" class="carte-formulaire">
     <div class="corps-formulaire">
         <div class="groupe-champ">

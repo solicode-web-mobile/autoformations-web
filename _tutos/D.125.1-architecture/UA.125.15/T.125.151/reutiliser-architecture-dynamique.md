@@ -49,7 +49,7 @@ Voici l'arborescence cible que nous souhaitons obtenir :
 1. C'est du HTML pur.
 2. Il utilise une boucle `foreach` pour afficher chaque catégorie récupérée par le traitement.
 
-```php
+```html
 <ul>
     <?php foreach ($categories as $category): ?>
         <li><?= $category['libelle'] ?></li>

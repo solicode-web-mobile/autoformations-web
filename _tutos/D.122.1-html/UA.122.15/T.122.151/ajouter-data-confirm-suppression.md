@@ -43,7 +43,7 @@ La classe `bouton-supprimer` gère le style visuel rouge ; la classe `js-confirm
 
 2. **Étape 2 — Ajouter `js-confirm-delete` et `data-confirm` :** Remplacez ce lien par la version annotée :
 
-```php
+```html
 <a href="liste.php?supprimer=<?= (int)$cat['id'] ?>"
    class="bouton-action bouton-supprimer js-confirm-delete"
    data-confirm="Voulez-vous vraiment supprimer cette catégorie ? (Les articles liés seront également supprimés)">
