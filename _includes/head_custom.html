@@ -1,28 +1,28 @@
-<link rel="stylesheet" href="{{ '/assets/css/base.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/core/assets/css/base.css' | relative_url }}">
 
 {% case page.layout %}
-  {% when "mission" %}
-    <link rel="stylesheet" href="{{ '/assets/css/mission.css' | relative_url }}">
-  {% when "competence" %}
-    <link rel="stylesheet" href="{{ '/assets/css/competence.css' | relative_url }}">
-  {% when "domaine" %}
-    <link rel="stylesheet" href="{{ '/assets/css/domaine.css' | relative_url }}">
+  {% when "mission", "missions" %}
+    <link rel="stylesheet" href="{{ '/core/assets/css/mission.css' | relative_url }}">
+  {% when "competence", "competences" %}
+    <link rel="stylesheet" href="{{ '/core/assets/css/competence.css' | relative_url }}">
+  {% when "domaine", "domaines" %}
+    <link rel="stylesheet" href="{{ '/core/assets/css/domaine.css' | relative_url }}">
   {% when "ua" %}
-    <link rel="stylesheet" href="{{ '/assets/css/ua.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/core/assets/css/ua.css' | relative_url }}">
   {% when "session" %}
-    <link rel="stylesheet" href="{{ '/assets/css/session.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/core/assets/css/session.css' | relative_url }}">
   {% when "tuto" %}
-    <link rel="stylesheet" href="{{ '/assets/css/tuto.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/core/assets/css/tuto.css' | relative_url }}">
   {% when "prototype" %}
-    <link rel="stylesheet" href="{{ '/assets/css/prototype.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/core/assets/css/prototype.css' | relative_url }}">
   {% when "lab" %}
-    <link rel="stylesheet" href="{{ '/assets/css/lab.css' | relative_url }}">
-  {% when "projet" %}
-    <link rel="stylesheet" href="{{ '/assets/css/projet.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/core/assets/css/lab.css' | relative_url }}">
+  {% when "projet", "projet-fil-rouge" %}
+    <link rel="stylesheet" href="{{ '/core/assets/css/projet.css' | relative_url }}">
 {% endcase %}
 
-<link rel="stylesheet" href="{{ '/assets/css/editor.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/algo-svg.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/core/assets/css/editor.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/core/assets/css/algo-svg.css' | relative_url }}">
 
 <link
         rel="stylesheet"
@@ -42,16 +42,16 @@
     });
 </script>
 
-<script defer src="{{ '/assets/js/tutorial-navigation.js' | relative_url }}"></script>
-<script defer src="{{ '/assets/js/text-resizer.js' | relative_url }}"></script>
-<script defer src="{{ '/assets/js/iframe-controls.js' | relative_url }}"></script>
+<script defer src="{{ '/core/assets/js/tutorial-navigation.js' | relative_url }}"></script>
+<script defer src="{{ '/core/assets/js/text-resizer.js' | relative_url }}"></script>
+<script defer src="{{ '/core/assets/js/iframe-controls.js' | relative_url }}"></script>
 
 <script>
     window.editeurCodeUrl = "{{ '/editeur-code' | relative_url }}";
     window.__jekyll_baseurl = "{{ site.baseurl }}";
 </script>
 
-<script defer src="{{ '/assets/js/code-editor-injector.js' | relative_url }}"></script>
-<script defer src="{{ '/assets/js/fullscreen-block.js' | relative_url }}"></script>
-<script defer src="{{ '/assets/js/sidebar-toggle.js' | relative_url }}"></script>
+<script defer src="{{ '/core/assets/js/code-editor-injector.js' | relative_url }}"></script>
+<script defer src="{{ '/core/assets/js/fullscreen-block.js' | relative_url }}"></script>
+<script defer src="{{ '/core/assets/js/sidebar-toggle.js' | relative_url }}"></script>
 

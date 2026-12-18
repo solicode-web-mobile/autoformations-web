@@ -1,4 +1,4 @@
-{% assign filtered_tutos = include.tutos | sort: "nav_order" %}
+{% assign filtered_tutos = include.tutos | sort: "nav_order" | sort: "etape" %}
 
 {% if filtered_tutos and filtered_tutos.size > 0 %}
 
@@ -39,6 +39,9 @@
 
         {% if tuto_normal %}
 
+          {% assign current_tuto_type = tuto_normal.type | default: tuto.type %}
+          {% assign current_tuto_mat = tuto_normal.maturite | default: include.maturite | default: ua.maturite %}
+
           <a
             href="{{ tuto_normal.url | relative_url }}"
             class="tuto-card {% if tuto.tuto_id == page.tuto_id %}tuto-card-active{% endif %}"
@@ -56,6 +59,55 @@
             <span class="tuto-card-title">
               {{ tuto_normal.title }}{% if tuto_normal.en_construction %} 🚧{% endif %}
             </span>
+
+            {% if current_tuto_type and current_tuto_type != "" %}
+              {% assign type_clean = current_tuto_type | replace: "tuto-", "" | strip %}
+              {% assign type_str = current_tuto_type | downcase %}
+              {% if type_str contains "atelier-notion" or type_str contains "corrige" or type_str contains "corrigé" %}
+                {% assign type_pill_class = "badge-atelier-corrige badge-atelier-notions" %}
+                {% assign type_pill_text = "Atelier corrigé" %}
+              {% elsif type_str contains "atelier" %}
+                {% assign type_pill_class = "badge-atelier" %}
+                {% assign type_pill_text = "Atelier" %}
+              {% elsif type_str contains "tach" or type_str contains "tâch" %}
+                {% assign type_pill_class = "badge-tache" %}
+                {% assign type_pill_text = "Tâche" %}
+              {% elsif type_str contains "notion" %}
+                {% assign type_pill_class = "badge-notion" %}
+                {% assign type_pill_text = "Notion" %}
+              {% elsif type_str contains "code" %}
+                {% assign type_pill_class = "badge-code" %}
+                {% assign type_pill_text = "Code" %}
+              {% else %}
+                {% assign type_pill_class = "badge-default" %}
+                {% assign type_pill_text = type_clean | capitalize %}
+              {% endif %}
+              <span class="badge-type tuto-card-badge-type tuto-card-badge-maturite {{ type_pill_class }}">
+                {{ type_pill_text }}
+              </span>
+            {% elsif current_tuto_mat %}
+              {% assign mat_pill = current_tuto_mat | replace: "UA-", "" | strip %}
+              {% assign mat_pill_str = current_tuto_mat | downcase %}
+              {% if mat_pill_str contains "tach" or mat_pill_str contains "tâch" or mat_pill_str contains "projet" %}
+                {% assign mat_pill_class = "badge-tache" %}
+                {% assign mat_pill_text = "Projet" %}
+              {% elsif mat_pill_str contains "ua-lab" %}
+                {% assign mat_pill_class = "badge-lab" %}
+                {% assign mat_pill_text = "UA-Lab" %}
+              {% elsif mat_pill_str contains "lab" %}
+                {% assign mat_pill_class = "badge-lab" %}
+                {% assign mat_pill_text = "Lab" %}
+              {% elsif mat_pill_str contains "tuto" %}
+                {% assign mat_pill_class = "badge-tuto" %}
+                {% assign mat_pill_text = "Tuto" %}
+              {% else %}
+                {% assign mat_pill_class = "badge-default" %}
+                {% assign mat_pill_text = mat_pill %}
+              {% endif %}
+              <span class="badge-maturite tuto-card-badge-maturite {{ mat_pill_class }}">
+                {{ mat_pill_text }}
+              </span>
+            {% endif %}
 
           </a>
 

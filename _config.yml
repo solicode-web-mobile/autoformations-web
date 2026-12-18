@@ -1,9 +1,15 @@
 title: Autoformations Web
 description: Autoformations Solicode
 
+filiere: "DWB"
+filiere_nom: "Développeur Web"
+niveau: "n1"
+layouts_dir: core/_layouts
+
 theme: just-the-docs
 
 url: https://solicode-web-mobile.github.io
+production_url: https://solicode-web-mobile.github.io
 baseurl: /autoformations-web
 
 repository: solicode-web-mobile/autoformations-web
@@ -161,3 +167,15 @@ just_the_docs:
     projets:
       name: "Sprints"
       nav_exclude: true
+
+exclude:
+  - core/README.md
+  - .agents/
+  - README.md
+  - tutos-en-attente.md
+  - serve.ps1
+  - temp.html
+  - "*.code-workspace"
+  - Gemfile
+  - Gemfile.lock
+  - vendor/

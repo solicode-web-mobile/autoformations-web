@@ -1,0 +1,57 @@
+{% assign is_atelier = false %}
+{% if page.type contains "atelier" %}
+  {% assign is_atelier = true %}
+{% endif %}
+
+{% if is_atelier and page.livrables and page.livrables.size > 0 %}
+<div class="tuto-solution-section tuto-solution-section--atelier" id="tuto-solution-section">
+  <div class="tuto-solution-toggle-wrapper">
+    <button
+      type="button"
+      class="btn-toggle-solution tuto-solution-toggle-btn"
+      id="btn-toggle-solution"
+      aria-expanded="false"
+      aria-controls="tuto-solution-container"
+    >
+      <span class="tuto-solution-toggle-icon">💡</span>
+      <span class="tuto-solution-toggle-text">Afficher la solution de référence de l'atelier</span>
+      <span class="tuto-solution-toggle-arrow">▼</span>
+    </button>
+  </div>
+
+  <div class="tuto-solution-container" id="tuto-solution-container" hidden>
+    <div class="tuto-solution-card">
+      <div class="tuto-solution-header">
+        <span class="tuto-solution-badge">💡 Solution Formateur (solution-ua-lab)</span>
+        <h3 class="tuto-solution-title">Livrables de référence de l'atelier</h3>
+      </div>
+      <p class="tuto-solution-desc">
+        Vous avez terminé votre travail ou vous souhaitez confronter votre production ? Consultez ci-dessous la solution de référence réalisée pour cet atelier :
+      </p>
+      <div class="tuto-solution-links">
+        {% for livrable in page.livrables %}
+          {% assign path = livrable.chemin | default: livrable %}
+          {% if path contains ".command.md" %}
+            <a href="{{ path | relative_url }}" class="tuto-solution-btn tuto-solution-btn-cli" target="_blank" rel="noopener noreferrer" title="Consulter le rapport d'exécution des commandes terminal">
+              <span class="tuto-solution-icon">💻</span>
+              <div class="tuto-solution-text">
+                <strong>Journal des commandes CLI</strong>
+                <small>{{ path | split: "/" | last }}</small>
+              </div>
+            </a>
+          {% elsif path != "" %}
+            {% assign doc_url = path | replace: '.md', '.html' | relative_url %}
+            <a href="{{ doc_url }}" class="tuto-solution-btn tuto-solution-btn-doc" target="_blank" rel="noopener noreferrer" title="Consulter la fiche de restitution technique détaillée">
+              <span class="tuto-solution-icon">📄</span>
+              <div class="tuto-solution-text">
+                <strong>Solution de l'atelier</strong>
+                <small>{{ path | split: "/" | last }}</small>
+              </div>
+            </a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+{% endif %}
