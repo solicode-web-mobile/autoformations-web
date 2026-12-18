@@ -5,7 +5,7 @@ slug: "maintenir-projet-versionne"
 permalink: /tutos/:slug/
 tuto_id: "T.151.181"
 type: "tuto-sequence"
-etape: 10060
+etape: 10040
 version: "normal"
 simplified: true
 ua: "UA.151.18"

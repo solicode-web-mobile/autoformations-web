@@ -113,6 +113,8 @@ Le document Markdown `daily-reporting-s9.md` comprenant :
 - [ ] Les prévisions pour le lendemain sont limitées à 1 ou 2 actions précises.
 - [ ] Le document ne contient aucune capture d'écran.
 
+- **Solution formateur :** [Voir `docs/gestion/daily-reporting-s9.md` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-09/docs/gestion/daily-reporting-s9.md)
+
 ---
 
 ## 5. Glossaire

@@ -119,6 +119,7 @@ Commitez et poussez votre fichier sur votre dépôt GitHub.
 * Vous avez mené une démarche de **veille technologique** en autonomie pour préparer votre prochaine étape d'apprentissage.
 * L'anticipation des concepts techniques vous permet d'aborder les ateliers pratiques avec confiance et curiosité.
 * Cette autonomie documentaire constitue une compétence clé tout au long de votre parcours de développeur.
+* **Solution formateur :** [Voir `docs/veille/slide.md` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-09/docs/veille/slide.md)
 
 ## Glossaire
 

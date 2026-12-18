@@ -144,6 +144,7 @@ La récupération complète de votre projet depuis GitHub et sa remise en servic
 * copier l'URL HTTPS d'un dépôt distant ;
 * exécuter `git clone` dans un terminal ;
 * vérifier l'historique et le bon fonctionnement de l'application récupérée.
+* **Solution formateur (`sprint-09`) :** [Voir le dossier `sprint-09` sur GitHub]({{ site.depot_imitation_url }}/tree/main/sprint-09)
 
 ## Glossaire
 

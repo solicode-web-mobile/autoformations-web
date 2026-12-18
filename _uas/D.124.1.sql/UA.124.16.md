@@ -11,6 +11,7 @@ description: Extraire l'utilisateur administrateur par email en SQL.
 notions:
   - Combinaison logique de critères (AND, OR, NOT) et parenthèses
   - Filtrage des enregistrements avec la clause WHERE
-livrable: src/admin/auth/login.php
+livrable: src/admin/auth/login-template.php, src/admin/auth/login.php
 travail_a_faire: Extraire l'utilisateur correspondant à l'adresse email saisie lors de la connexion.
+---
 ---

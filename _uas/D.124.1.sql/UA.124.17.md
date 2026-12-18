@@ -13,7 +13,7 @@ notions:
   - Diagnostic et correction d'une requête SQL logique
   - Recherche partielle de texte (LIKE et jokers)
 livrable: >-
-  src/admin/categories/liste.php, src/admin/categories/liste-template.php, src/admin/articles/liste.php,
-  src/admin/articles/liste-template.php
+  src/admin/categories/liste.php, src/admin/categories/liste-template.php, src/admin/categories/form-template.php,
+  src/admin/articles/liste.php, src/admin/articles/liste-template.php, src/admin/articles/form-template.php
 travail_a_faire: Rechercher par mot-clé avec LIKE et combiner dynamiquement plusieurs filtres SQL avec AND.
 ---

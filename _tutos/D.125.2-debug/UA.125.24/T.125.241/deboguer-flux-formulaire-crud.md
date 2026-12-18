@@ -163,6 +163,7 @@ Le diagnostic est précis : la requête SQL attend un paramètre `:date`, mais l
 - L'inspection de l'exception `$e` révèle le paramètre manquant dans la requête préparée.
 - La requête PDO est corrigée en fournissant toutes les clés attendues.
 - La soumission du formulaire insère avec succès l'enregistrement dans MySQL et la redirection affiche l'article.
+- **Solution formateur (`sprint-09`) :** [`src/admin/articles/form.php`]({{ site.depot_imitation_url }}/blob/main/sprint-09/src/admin/articles/form.php) · [`src/admin/articles/liste.php`]({{ site.depot_imitation_url }}/blob/main/sprint-09/src/admin/articles/liste.php)
 
 ---
 
