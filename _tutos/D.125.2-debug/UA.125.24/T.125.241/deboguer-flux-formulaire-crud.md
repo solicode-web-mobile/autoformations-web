@@ -5,7 +5,7 @@ slug: "deboguer-flux-formulaire-crud"
 permalink: /tutos/deboguer-flux-formulaire-crud/
 tuto_id: "T.125.241"
 type: "tuto-sequence"
-etape: 9100
+etape: 9040
 version: "normal"
 ua: "UA.125.24"
 domain: "D.125.2"

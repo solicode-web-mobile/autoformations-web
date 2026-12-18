@@ -5,7 +5,7 @@ slug: "cloner-projet-github"
 permalink: /tutos/:slug/
 tuto_id: "T.151.171"
 type: "tuto-sequence"
-etape: 9140
+etape: 9060
 version: "normal"
 simplified: true
 ua: "UA.151.17"
