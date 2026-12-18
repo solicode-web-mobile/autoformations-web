@@ -4,7 +4,8 @@ layout: tuto
 slug: "navigation-interne-par-ancres"
 permalink: /tutos/:slug/
 tuto_id: "T.122.124"
-type: "classique"
+type: "tuto-sequence"
+etape: 3123
 version: "normal"
 ua: "UA.122.12"
 nav_order: 4

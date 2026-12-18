@@ -4,7 +4,8 @@ layout: tuto
 slug: "les-contenus-autonomes"
 permalink: /tutos/:slug/
 tuto_id: "T.122.123"
-type: "classique"
+type: "tuto-sequence"
+etape: 3122
 version: "normal"
 ua: "UA.122.12"
 nav_order: 3

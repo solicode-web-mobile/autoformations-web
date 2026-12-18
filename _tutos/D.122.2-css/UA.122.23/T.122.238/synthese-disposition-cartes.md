@@ -4,7 +4,8 @@ layout: tuto
 slug: "synthese-disposition-cartes"
 permalink: /tutos/synthese-disposition-cartes/
 tuto_id: "T.122.238"
-type: "classique"
+type: "tuto-sequence"
+etape: 3187
 version: "normal"
 ua: "UA.122.23"
 nav_order: 8

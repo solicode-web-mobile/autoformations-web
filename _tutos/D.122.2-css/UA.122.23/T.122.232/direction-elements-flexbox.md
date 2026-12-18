@@ -4,7 +4,8 @@ layout: tuto
 slug: "direction-elements-flexbox"
 permalink: /tutos/direction-elements-flexbox/
 tuto_id: "T.122.232"
-type: "classique"
+type: "tuto-sequence"
+etape: 3181
 version: "normal"
 ua: "UA.122.23"
 nav_order: 2

@@ -4,7 +4,8 @@ layout: tuto
 slug: "en-tete-navigation-pied-de-page"
 permalink: /tutos/:slug/
 tuto_id: "T.122.121"
-type: "classique"
+type: "tuto-sequence"
+etape: 3120
 version: "normal"
 ua: "UA.122.12"
 nav_order: 1

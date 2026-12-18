@@ -4,7 +4,8 @@ layout: tuto
 slug: "modeliser-liaison-identifiant-compose"
 permalink: /tutos/:slug/compact
 tuto_id: "T.112.134"
-type: "classique"
+type: "tuto-sequence"
+etape: 3023
 version: "compact"
 ua: "UA.112.13"
 nav_order: 8

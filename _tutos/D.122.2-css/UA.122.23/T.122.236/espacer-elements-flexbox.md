@@ -4,7 +4,8 @@ layout: tuto
 slug: "espacer-elements-flexbox"
 permalink: /tutos/espacer-elements-flexbox/
 tuto_id: "T.122.236"
-type: "classique"
+type: "tuto-sequence"
+etape: 3185
 version: "normal"
 ua: "UA.122.23"
 nav_order: 6

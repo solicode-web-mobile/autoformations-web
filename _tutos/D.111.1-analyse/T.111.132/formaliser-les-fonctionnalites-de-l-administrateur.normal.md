@@ -4,7 +4,8 @@ layout: tuto
 slug: "formaliser-les-fonctionnalites-de-l-administrateur"
 permalink: /tutos/:slug/
 tuto_id: "T.111.132"
-type: "classique"
+type: "tuto-sequence"
+etape: 3001
 version: "normal"
 ua: "UA.111.13"
 nav_order: 2

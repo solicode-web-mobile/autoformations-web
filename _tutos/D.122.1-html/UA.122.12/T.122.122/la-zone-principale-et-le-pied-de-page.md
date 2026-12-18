@@ -4,7 +4,8 @@ layout: tuto
 slug: "le-coeur-de-la-page"
 permalink: /tutos/:slug/
 tuto_id: "T.122.122"
-type: "classique"
+type: "tuto-sequence"
+etape: 3121
 version: "normal"
 ua: "UA.122.12"
 nav_order: 2

@@ -4,7 +4,8 @@ layout: tuto
 slug: "construire-algorithmes-elementaires-tableau"
 permalink: /tutos/:slug/
 tuto_id: "T.121.135"
-type: "algorithme"
+type: "tuto-isole"
+etape: 3044
 version: "normal"
 ua: "UA.121.13"
 nav_order: 5

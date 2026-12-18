@@ -4,7 +4,8 @@ layout: tuto
 slug: "observer-occurrences-reperer-repetitions"
 permalink: /tutos/:slug/compact
 tuto_id: "T.112.131"
-type: "classique"
+type: "tuto-sequence"
+etape: 3020
 version: "compact"
 ua: "UA.112.13"
 nav_order: 5

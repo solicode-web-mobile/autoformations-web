@@ -4,7 +4,8 @@ layout: tuto
 slug: "acceder-modifier-elements-tableau"
 permalink: /tutos/:slug/
 tuto_id: "T.121.132"
-type: "classique"
+type: "tuto-isole"
+etape: 3041
 version: "normal"
 ua: "UA.121.13"
 nav_order: 2

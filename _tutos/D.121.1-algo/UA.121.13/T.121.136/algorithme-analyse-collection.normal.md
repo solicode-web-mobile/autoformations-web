@@ -4,7 +4,8 @@ layout: tuto
 slug: "algorithme-analyser-collection"
 permalink: /tutos/:slug/
 tuto_id: "T.121.136"
-type: "algorithme"
+type: "tuto-isole"
+etape: 3045
 version: "normal"
 ua: "UA.121.13"
 nav_order: 6

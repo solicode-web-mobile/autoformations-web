@@ -4,7 +4,8 @@ layout: tuto
 slug: "decouvrir-flexbox"
 permalink: /tutos/decouvrir-flexbox/
 tuto_id: "T.122.231"
-type: "classique"
+type: "tuto-sequence"
+etape: 3180
 version: "normal"
 ua: "UA.122.23"
 nav_order: 1

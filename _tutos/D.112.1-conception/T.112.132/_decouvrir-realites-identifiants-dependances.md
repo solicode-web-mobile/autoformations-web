@@ -4,7 +4,8 @@ layout: tuto
 slug: "decouvrir-entite-identifiant-repetition"
 permalink: /tutos/:slug/
 tuto_id: "T.112.132"
-type: "classique"
+type: "tuto-sequence"
+etape: 3021
 version: "normal"
 ua: "UA.112.13"
 nav_order: 6

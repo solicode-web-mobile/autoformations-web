@@ -4,7 +4,8 @@ layout: tuto
 slug: "demarrer-serveur-statique"
 permalink: /tutos/demarrer-serveur-statique/
 tuto_id: "T.141.111"
-type: "classique"
+type: "tuto-isole"
+etape: 3200
 version: "normal"
 ua: "UA.141.11"
 nav_order: 1

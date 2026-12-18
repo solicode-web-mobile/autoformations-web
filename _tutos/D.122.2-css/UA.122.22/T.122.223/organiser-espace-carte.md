@@ -4,7 +4,8 @@ layout: tuto
 slug: "organiser-espace-carte"
 permalink: /tutos/organiser-espace-carte/
 tuto_id: "T.122.223"
-type: "classique"
+type: "tuto-sequence"
+etape: 3142
 version: "normal"
 ua: "UA.122.22"
 nav_order: 3

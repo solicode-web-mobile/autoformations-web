@@ -4,7 +4,8 @@ layout: tuto
 slug: "regrouper-ressources-css"
 permalink: /tutos/regrouper-ressources-css/
 tuto_id: "T.125.121"
-type: "classique"
+type: "tuto-sequence"
+etape: 3160
 version: "normal"
 ua: "UA.125.12"
 nav_order: 1

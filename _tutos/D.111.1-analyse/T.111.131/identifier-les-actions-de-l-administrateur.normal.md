@@ -4,7 +4,8 @@ layout: tuto
 slug: "reperer-les-actions-de-l-administrateur"
 permalink: /tutos/:slug/
 tuto_id: "T.111.131"
-type: "classique"
+type: "tuto-sequence"
+etape: 3000
 version: "normal"
 ua: "UA.111.13"
 nav_order: 1

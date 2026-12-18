@@ -4,7 +4,8 @@ layout: tuto
 slug: "separer-html-css-js"
 permalink: /tutos/separer-html-css-js/
 tuto_id: "T.125.111"
-type: "classique"
+type: "tuto-sequence"
+etape: 3100
 version: "normal"
 ua: "UA.125.11"
 nav_order: 1

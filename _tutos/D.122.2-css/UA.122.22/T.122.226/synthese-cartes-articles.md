@@ -4,7 +4,8 @@ layout: tuto
 slug: "synthese-cartes-articles"
 permalink: /tutos/synthese-cartes-articles/
 tuto_id: "T.122.226"
-type: "classique"
+type: "tuto-sequence"
+etape: 3145
 version: "normal"
 ua: "UA.122.22"
 nav_order: 6

@@ -4,7 +4,8 @@ layout: tuto
 slug: "3-zones-git"
 permalink: /tutos/3-zones-git/
 tuto_id: "T.151.121"
-type: "classique"
+type: "tuto-sequence"
+etape: 3060
 version: "normal"
 ua: "UA.151.12"
 domain: "D.151.1"

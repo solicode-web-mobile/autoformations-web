@@ -4,7 +4,8 @@ layout: tuto
 slug: "repartir-elements-flexbox"
 permalink: /tutos/repartir-elements-flexbox/
 tuto_id: "T.122.233"
-type: "classique"
+type: "tuto-sequence"
+etape: 3182
 version: "normal"
 ua: "UA.122.23"
 nav_order: 3

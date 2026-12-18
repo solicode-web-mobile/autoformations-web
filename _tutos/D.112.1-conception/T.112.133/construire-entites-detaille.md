@@ -4,7 +4,8 @@ layout: tuto
 slug: "construire-entites-donnees"
 permalink: /tutos/:slug/detaille
 tuto_id: "T.112.133"
-type: "classique"
+type: "tuto-sequence"
+etape: 3022
 version: "detaille"
 ua: "UA.112.13"
 nav_order: 7

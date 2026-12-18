@@ -4,7 +4,8 @@ layout: tuto
 slug: "repartir-espace-cartes"
 permalink: /tutos/repartir-espace-cartes/
 tuto_id: "T.122.237"
-type: "classique"
+type: "tuto-sequence"
+etape: 3186
 version: "normal"
 ua: "UA.122.23"
 nav_order: 7

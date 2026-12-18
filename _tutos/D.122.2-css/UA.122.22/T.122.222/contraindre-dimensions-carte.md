@@ -4,7 +4,8 @@ layout: tuto
 slug: "contraindre-dimensions-carte"
 permalink: /tutos/contraindre-dimensions-carte/
 tuto_id: "T.122.222"
-type: "classique"
+type: "tuto-sequence"
+etape: 3141
 version: "normal"
 ua: "UA.122.22"
 nav_order: 2

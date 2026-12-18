@@ -4,7 +4,8 @@ layout: tuto
 slug: "parcourir-tableau"
 permalink: /tutos/:slug/
 tuto_id: "T.121.133"
-type: "classique"
+type: "tuto-isole"
+etape: 3042
 version: "normal"
 ua: "UA.121.13"
 nav_order: 3

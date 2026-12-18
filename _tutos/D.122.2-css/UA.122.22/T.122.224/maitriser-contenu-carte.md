@@ -4,7 +4,8 @@ layout: tuto
 slug: "maitriser-contenu-carte"
 permalink: /tutos/maitriser-contenu-carte/
 tuto_id: "T.122.224"
-type: "classique"
+type: "tuto-sequence"
+etape: 3143
 version: "normal"
 ua: "UA.122.22"
 nav_order: 4

@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-php-dynamique"
 permalink: /tutos/:slug/
 tuto_id: "T.161.131"
+type: "tuto-isole"
+etape: 3220
 version: "normal"
 ua: "UA.161.13"
 nav_order: 1

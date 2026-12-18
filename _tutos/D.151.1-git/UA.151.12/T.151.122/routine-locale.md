@@ -4,7 +4,8 @@ layout: tuto
 slug: "routine-locale"
 permalink: /tutos/routine-locale/
 tuto_id: "T.151.122"
-type: "classique"
+type: "tuto-sequence"
+etape: 3061
 version: "normal"
 ua: "UA.151.12"
 domain: "D.151.1"

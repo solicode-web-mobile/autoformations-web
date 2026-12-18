@@ -4,7 +4,8 @@ layout: tuto
 slug: "estimer-temps-integration"
 permalink: /tutos/:slug/
 tuto_id: "T.152.221"
-type: "classique"
+type: "tuto-isole"
+etape: 3080
 version: "normal"
 ua: "UA.152.22"
 domain: "D.152.2"
