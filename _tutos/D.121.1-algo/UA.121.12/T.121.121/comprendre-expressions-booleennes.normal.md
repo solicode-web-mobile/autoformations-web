@@ -4,7 +4,8 @@ layout: tuto
 slug: "comprendre-expressions-booleennes"
 permalink: /tutos/:slug/
 tuto_id: "T.121.121"
-type: "classique"
+type: "tuto-isole"
+etape: 2040
 version: "normal"
 ua: "UA.121.12"
 nav_order: 1

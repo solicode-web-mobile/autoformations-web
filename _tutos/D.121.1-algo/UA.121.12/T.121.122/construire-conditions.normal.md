@@ -4,7 +4,8 @@ layout: tuto
 slug: "construire-conditions"
 permalink: /tutos/:slug/
 tuto_id: "T.121.122"
-type: "classique"
+type: "tuto-isole"
+etape: 2041
 version: "normal"
 ua: "UA.121.12"
 nav_order: 2

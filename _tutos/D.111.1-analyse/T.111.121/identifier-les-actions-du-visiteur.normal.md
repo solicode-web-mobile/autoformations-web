@@ -4,7 +4,8 @@ layout: tuto
 slug: "reperer-les-actions-du-visiteur"
 permalink: /tutos/:slug/
 tuto_id: "T.111.121"
-type: "classique"
+type: "tuto-sequence"
+etape: 2000
 version: "normal"
 ua: "UA.111.12"
 nav_order: 1

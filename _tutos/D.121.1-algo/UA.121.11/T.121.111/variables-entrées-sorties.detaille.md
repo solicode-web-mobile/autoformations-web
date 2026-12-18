@@ -4,6 +4,8 @@ layout: tuto
 slug: "afficher-son-nom-javascript"
 permalink: /tutos/:slug/detaille
 tuto_id: "T.121.111"
+type: "tuto-isole"
+etape: 1060
 version: "detaille"
 ua: "UA.121.11"
 nav_order: 1

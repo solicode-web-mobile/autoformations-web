@@ -4,7 +4,8 @@ layout: tuto
 slug: "distinguer-information-donnee-valeur"
 permalink: /tutos/:slug/
 tuto_id: "T.112.111"
-type: "classique"
+type: "tuto-sequence"
+etape: 1040
 version: "normal"
 ua: "UA.112.11"
 nav_order: 1

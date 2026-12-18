@@ -4,7 +4,8 @@ layout: tuto
 slug: "arriere-plans-affichage-css"
 permalink: /tutos/:slug/compact
 tuto_id: "T.122.215"
-type: "classique"
+type: "tuto-sequence"
+etape: 2144
 version: "compact"
 ua: "UA.122.21"
 nav_order: 5

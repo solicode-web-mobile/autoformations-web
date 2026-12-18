@@ -4,7 +4,8 @@ layout: tuto
 slug: "concepts-base-git-github"
 permalink: /tutos/concepts-base-git-github/
 tuto_id: "T.151.112"
-type: "classique"
+type: "tuto-isole"
+etape: 2081
 version: "normal"
 ua: "UA.151.11"
 domain: "D.151.1"

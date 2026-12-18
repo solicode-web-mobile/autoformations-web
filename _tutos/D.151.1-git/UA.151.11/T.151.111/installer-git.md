@@ -4,7 +4,8 @@ layout: tuto
 slug: "installer-git"
 permalink: /tutos/installer-git/
 tuto_id: "T.151.111"
-type: "classique"
+type: "tuto-isole"
+etape: 2080
 version: "normal"
 ua: "UA.151.11"
 domain: "D.151.1"

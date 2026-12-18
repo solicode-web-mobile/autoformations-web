@@ -4,6 +4,8 @@ layout: tuto
 slug: "partage-google-slides"
 permalink: /tutos/:slug/
 tuto_id: "T.161.111"
+type: "tuto-isole"
+etape: 1080
 version: "normal"
 ua: "UA.161.11"
 nav_order: 1

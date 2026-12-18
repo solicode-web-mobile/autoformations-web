@@ -4,7 +4,8 @@ layout: tuto
 slug: "construire-boucles"
 permalink: /tutos/:slug/
 tuto_id: "T.121.123"
-type: "classique"
+type: "tuto-isole"
+etape: 2042
 version: "normal"
 ua: "UA.121.12"
 nav_order: 3

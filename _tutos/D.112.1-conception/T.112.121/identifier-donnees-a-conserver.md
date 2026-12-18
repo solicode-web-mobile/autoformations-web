@@ -4,7 +4,8 @@ layout: tuto
 slug: "identifier-donnees-a-conserver"
 permalink: /tutos/:slug/
 tuto_id: "T.112.121"
-type: "classique"
+type: "tuto-sequence"
+etape: 2020
 version: "normal"
 ua: "UA.112.12"
 nav_order: 2

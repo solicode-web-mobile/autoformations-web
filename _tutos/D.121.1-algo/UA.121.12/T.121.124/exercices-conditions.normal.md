@@ -4,7 +4,8 @@ layout: tuto
 slug: "exercices-conditions"
 permalink: /tutos/:slug/
 tuto_id: "T.121.124"
-type: "classique"
+type: "tuto-isole"
+etape: 2043
 version: "normal"
 ua: "UA.121.12"
 nav_order: 4

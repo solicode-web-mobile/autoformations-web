@@ -4,7 +4,8 @@ layout: tuto
 slug: "installation-visual-studio-code"
 permalink: /tutos/:slug/
 tuto_id: "T.122.110"
-type: "classique"
+type: "tuto-isole"
+etape: 2120
 version: "normal"
 ua: "UA.122.11"
 nav_order: 0

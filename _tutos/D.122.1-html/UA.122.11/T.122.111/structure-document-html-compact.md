@@ -4,7 +4,8 @@ layout: tuto
 slug: "structure-document-html"
 permalink: /tutos/:slug/compact
 tuto_id: "T.122.111"
-type: "classique"
+type: "tuto-sequence"
+etape: 2121
 version: "compact"
 ua: "UA.122.11"
 nav_order: 1

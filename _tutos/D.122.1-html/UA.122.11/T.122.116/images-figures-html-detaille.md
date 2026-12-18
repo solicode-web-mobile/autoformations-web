@@ -4,7 +4,8 @@ layout: tuto
 slug: "images-figures-html"
 permalink: /tutos/:slug/detaille
 tuto_id: "T.122.116"
-type: "classique"
+type: "tuto-sequence"
+etape: 2126
 version: "detaille"
 ua: "UA.122.11"
 nav_order: 6

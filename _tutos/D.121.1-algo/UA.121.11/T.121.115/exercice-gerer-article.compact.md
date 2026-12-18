@@ -4,6 +4,8 @@ layout: tuto
 slug: "exercice-gerer-article"
 permalink: /tutos/:slug/compact
 tuto_id: "T.121.115"
+type: "tuto-isole"
+etape: 1064
 version: "compact"
 ua: "UA.121.11"
 nav_order: 5

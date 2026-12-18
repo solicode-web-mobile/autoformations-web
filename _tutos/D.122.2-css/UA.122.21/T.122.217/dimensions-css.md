@@ -4,7 +4,8 @@ layout: tuto
 slug: "dimensions-css"
 permalink: /tutos/:slug/
 tuto_id: "T.122.217"
-type: "classique"
+type: "tuto-sequence"
+etape: 2146
 version: "normal"
 ua: "UA.122.21"
 nav_order: 7

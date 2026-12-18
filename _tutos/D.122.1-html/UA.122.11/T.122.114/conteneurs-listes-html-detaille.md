@@ -4,7 +4,8 @@ layout: tuto
 slug: "conteneurs-listes-html"
 permalink: /tutos/:slug/detaille
 tuto_id: "T.122.114"
-type: "classique"
+type: "tuto-sequence"
+etape: 2124
 version: "detaille"
 ua: "UA.122.11"
 nav_order: 4

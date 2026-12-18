@@ -4,6 +4,8 @@ layout: tuto
 slug: "variables-entrées-sorties"
 permalink: /tutos/:slug/
 tuto_id: "T.121.111"
+type: "tuto-isole"
+etape: 1060
 version: "normal"
 ua: "UA.121.11"
 nav_order: 1

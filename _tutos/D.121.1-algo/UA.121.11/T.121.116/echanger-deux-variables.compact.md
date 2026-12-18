@@ -4,6 +4,8 @@ layout: tuto
 slug: "echanger-deux-variables"
 permalink: /tutos/:slug/compact
 tuto_id: "T.121.116"
+type: "tuto-isole"
+etape: 1065
 version: "compact"
 ua: "UA.121.11"
 nav_order: 6

@@ -4,7 +4,8 @@ layout: tuto
 slug: "deboguer-javascript-breakpoints"
 permalink: /tutos/deboguer-javascript-breakpoints/
 tuto_id: "T.125.211"
-type: "classique"
+type: "tuto-isole"
+etape: 2060
 version: "normal"
 ua: "UA.125.21"
 domain: "D.125.2"

@@ -4,7 +4,8 @@ layout: tuto
 slug: "balise-element-attribut-html"
 permalink: /tutos/:slug/detaille
 tuto_id: "T.122.112"
-type: "classique"
+type: "tuto-sequence"
+etape: 2122
 version: "detaille"
 ua: "UA.122.11"
 nav_order: 2

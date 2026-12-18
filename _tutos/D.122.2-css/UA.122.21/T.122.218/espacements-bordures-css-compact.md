@@ -4,7 +4,8 @@ layout: tuto
 slug: "espacements-bordures"
 permalink: /tutos/:slug/compact
 tuto_id: "T.122.218"
-type: "classique"
+type: "tuto-sequence"
+etape: 2147
 version: "compact"
 ua: "UA.122.21"
 nav_order: 8

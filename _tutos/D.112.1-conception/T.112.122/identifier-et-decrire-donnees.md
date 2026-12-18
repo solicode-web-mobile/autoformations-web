@@ -4,7 +4,8 @@ layout: tuto
 slug: "identifier-decrire-donnees-maquette"
 permalink: /tutos/:slug/
 tuto_id: "T.112.122"
-type: "classique"
+type: "tuto-sequence"
+etape: 2021
 version: "normal"
 ua: "UA.112.12"
 nav_order: 3

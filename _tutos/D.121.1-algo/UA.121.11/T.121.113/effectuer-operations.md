@@ -4,6 +4,8 @@ layout: tuto
 slug: "effectuer-operations"
 permalink: /tutos/:slug
 tuto_id: "T.121.113"
+type: "tuto-isole"
+etape: 1062
 version: "normal"
 ua: "UA.121.11"
 nav_order: 3

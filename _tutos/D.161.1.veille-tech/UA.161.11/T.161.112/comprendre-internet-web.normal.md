@@ -4,6 +4,8 @@ layout: tuto
 slug: "comprendre-internet-web"
 permalink: /tutos/:slug/
 tuto_id: "T.161.112"
+type: "tuto-isole"
+etape: 1081
 version: "normal"
 ua: "UA.161.11"
 nav_order: 2

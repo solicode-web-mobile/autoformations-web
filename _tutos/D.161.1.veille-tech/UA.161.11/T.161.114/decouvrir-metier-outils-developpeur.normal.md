@@ -4,6 +4,8 @@ layout: tuto
 slug: "decouvrir-metier-outils-developpeur"
 permalink: /tutos/:slug/
 tuto_id: "T.161.114"
+type: "tuto-isole"
+etape: 1083
 version: "normal"
 ua: "UA.161.11"
 nav_order: 4

@@ -4,7 +4,8 @@ layout: tuto
 slug: "exercices-boucles"
 permalink: /tutos/:slug/
 tuto_id: "T.121.125"
-type: "classique"
+type: "tuto-isole"
+etape: 2044
 version: "normal"
 ua: "UA.121.12"
 nav_order: 5

@@ -4,7 +4,8 @@ layout: tuto
 slug: "sauvegarder-vs-code"
 permalink: /tutos/sauvegarder-vs-code/
 tuto_id: "T.151.113"
-type: "classique"
+type: "tuto-sequence"
+etape: 2082
 version: "normal"
 ua: "UA.151.11"
 domain: "D.151.1"

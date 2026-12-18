@@ -4,6 +4,8 @@ layout: tuto
 slug: "langages-fondamentaux-web"
 permalink: /tutos/:slug/
 tuto_id: "T.161.113"
+type: "tuto-isole"
+etape: 1082
 version: "normal"
 ua: "UA.161.11"
 nav_order: 3

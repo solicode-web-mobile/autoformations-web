@@ -4,7 +4,8 @@ layout: tuto
 slug: "informations-textes-html"
 permalink: /tutos/:slug/
 tuto_id: "T.122.113"
-type: "classique"
+type: "tuto-sequence"
+etape: 2123
 version: "normal"
 ua: "UA.122.11"
 nav_order: 3

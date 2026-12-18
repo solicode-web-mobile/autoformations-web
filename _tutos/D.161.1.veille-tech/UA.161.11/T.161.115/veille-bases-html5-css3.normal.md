@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-bases-html5-css3"
 permalink: /tutos/:slug/
 tuto_id: "T.161.115"
+type: "tuto-isole"
+etape: 1084
 version: "normal"
 ua: "UA.161.11"
 nav_order: 5

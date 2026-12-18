@@ -4,6 +4,8 @@ layout: tuto
 slug: "manipuler-variables"
 permalink: /tutos/:slug/
 tuto_id: "T.121.112"
+type: "tuto-isole"
+etape: 1061
 version: "normal"
 ua: "UA.121.11"
 nav_order: 2

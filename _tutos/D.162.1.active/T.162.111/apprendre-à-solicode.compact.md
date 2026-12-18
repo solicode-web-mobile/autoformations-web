@@ -4,6 +4,8 @@ layout: tuto
 slug: "apprendre-à-solicode"
 permalink: /tutos/:slug/compact
 tuto_id: "T.162.111"
+type: "tuto-isole"
+etape: 1000
 version: "compact"
 ua: "UA.162.11"
 nav_order: 1

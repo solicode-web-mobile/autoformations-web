@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-flexbox-grid"
 permalink: /tutos/:slug/
 tuto_id: "T.161.121"
+type: "tuto-isole"
+etape: 2160
 version: "normal"
 ua: "UA.161.12"
 nav_order: 1

@@ -4,7 +4,8 @@ layout: tuto
 slug: "identifier-les-acteurs-du-blog"
 permalink: /tutos/:slug/
 tuto_id: "T.111.112"
-type: "classique"
+type: "tuto-sequence"
+etape: 1021
 version: "normal"
 ua: "UA.111.11"
 nav_order: 2

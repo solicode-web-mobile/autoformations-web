@@ -4,7 +4,8 @@ layout: tuto
 slug: "analyser-consigne-criteres"
 permalink: /tutos/:slug/
 tuto_id: "T.152.211"
-type: "classique"
+type: "tuto-isole"
+etape: 2100
 version: "normal"
 ua: "UA.152.21"
 domain: "D.152.2"

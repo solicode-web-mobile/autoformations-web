@@ -4,6 +4,8 @@ layout: tuto
 slug: "recevoir-donnees"
 permalink: /tutos/:slug/
 tuto_id: "T.121.114"
+type: "tuto-isole"
+etape: 1063
 version: "normal"
 ua: "UA.121.11"
 nav_order: 4

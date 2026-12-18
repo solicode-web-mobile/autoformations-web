@@ -4,7 +4,8 @@ layout: tuto
 slug: "tutoriel-synthese-css"
 permalink: /tutos/:slug/compact
 tuto_id: "T.122.2110"
-type: "classique"
+type: "tuto-sequence"
+etape: 2149
 version: "compact"
 ua: "UA.122.21"
 nav_order: 10

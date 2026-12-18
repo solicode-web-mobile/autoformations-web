@@ -4,7 +4,8 @@ layout: tuto
 slug: "syntaxe-css"
 permalink: /tutos/:slug/compact
 tuto_id: "T.122.211"
-type: "classique"
+type: "tuto-sequence"
+etape: 2140
 version: "compact"
 ua: "UA.122.21"
 nav_order: 1

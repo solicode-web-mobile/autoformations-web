@@ -4,7 +4,8 @@ layout: tuto
 slug: "formaliser-les-fonctionnalites-du-visiteur"
 permalink: /tutos/:slug/
 tuto_id: "T.111.122"
-type: "classique"
+type: "tuto-sequence"
+etape: 2001
 version: "normal"
 ua: "UA.111.12"
 nav_order: 2

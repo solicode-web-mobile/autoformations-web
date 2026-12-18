@@ -4,7 +4,8 @@ layout: tuto
 slug: "tutoriel-synthese"
 permalink: /tutos/:slug/
 tuto_id: "T.122.117"
-type: "classique"
+type: "tuto-sequence"
+etape: 2127
 version: "normal"
 ua: "UA.122.11"
 nav_order: 7

@@ -4,7 +4,8 @@ layout: tuto
 slug: "construire-dictionnaire-donnees"
 permalink: /tutos/:slug/
 tuto_id: "T.112.123"
-type: "classique"
+type: "tuto-sequence"
+etape: 2022
 version: "normal"
 ua: "UA.112.12"
 nav_order: 4

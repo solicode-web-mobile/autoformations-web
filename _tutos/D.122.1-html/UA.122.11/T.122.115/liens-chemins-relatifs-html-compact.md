@@ -4,7 +4,8 @@ layout: tuto
 slug: "liens-chemins-relatifs-html"
 permalink: /tutos/:slug/compact
 tuto_id: "T.122.115"
-type: "classique"
+type: "tuto-sequence"
+etape: 2125
 version: "compact"
 ua: "UA.122.11"
 nav_order: 5

@@ -4,7 +4,8 @@ layout: tuto
 slug: "construire-pyramide-etoiles"
 permalink: /tutos/:slug/
 tuto_id: "T.121.126"
-type: "algorithme"
+type: "tuto-isole"
+etape: 2045
 version: "normal"
 ua: "UA.121.12"
 nav_order: 6

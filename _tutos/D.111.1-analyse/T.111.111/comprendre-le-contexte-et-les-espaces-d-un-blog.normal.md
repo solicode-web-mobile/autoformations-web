@@ -4,7 +4,8 @@ layout: tuto
 slug: "comprendre-le-contexte-et-les-espaces-d-un-blog"
 permalink: /tutos/:slug/
 tuto_id: "T.111.111"
-type: "classique"
+type: "tuto-sequence"
+etape: 1020
 version: "normal"
 ua: "UA.111.11"
 nav_order: 1
