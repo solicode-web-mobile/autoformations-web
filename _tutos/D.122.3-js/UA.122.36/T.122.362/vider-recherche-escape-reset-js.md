@@ -81,7 +81,7 @@ Tester `champ.value !== ''` évite un travail inutile si le champ est déjà vid
 **Résultat attendu :** Appuyer sur **Échap** efface instantanément le mot saisi dans le champ ciblé sans recharger la page. Cliquer sur **Réinitialiser** vide les champs et recharge `liste.php` avec la liste complète.
 
 ## 6. Bilan & Livrable
-- **Vous savez maintenant :** Interceptar la touche `Escape` avec `keydown` sur une collection `querySelectorAll()` et coordonner la réinitialisation d'un formulaire de recherche.
+- **Vous savez maintenant :** Intercepter la touche `Escape` avec `keydown` sur une collection `querySelectorAll()` et coordonner la réinitialisation d'un formulaire de recherche.
 - **Livrable réel :** `src/js/admin.js`
 - **Solution formateur :** [`src/js/admin.js`]({{ site.depot_imitation_url }}/blob/main/sprint-11/src/js/admin.js)
 

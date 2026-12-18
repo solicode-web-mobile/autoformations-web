@@ -8,7 +8,7 @@ ordre: 34
 duree: 1
 objectif: Adapter les pages Public et l'espace Admin aux tablettes et mobiles à l'aide des media queries CSS.
 description: >-
-  Comprendre les unités fluides et les media queries CSS ; Rendre l'espace Public responsive (layout.css et pages.css) ;
+  Comprendre les unités fluides et adapter le layout responsive ; Rendre les pages Public responsive (pages.css) ;
   Rendre l'espace Admin responsive (admin-style.css).
 notions:
   - Adaptation responsive, unités relatives et media queries
