@@ -4,7 +4,8 @@ layout: tuto
 slug: "utiliser-parametres-retour"
 permalink: /tutos/:slug/
 tuto_id: "T.121.143"
-type: "classique"
+type: "tuto-isole"
+etape: 5022
 version: "normal"
 ua: "UA.121.14"
 nav_order: 3

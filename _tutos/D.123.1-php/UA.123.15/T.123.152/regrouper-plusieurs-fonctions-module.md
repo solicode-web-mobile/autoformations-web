@@ -5,6 +5,8 @@ sous_titre: "Centraliser les différentes sources de données dans un module dé
 slug: "regrouper-plusieurs-fonctions-module"
 permalink: /tutos/regrouper-plusieurs-fonctions-module/
 tuto_id: "T.123.152"
+type: "tuto-sequence"
+etape: 5041
 version: "normal"
 ua: "UA.123.15"
 nav_order: 2

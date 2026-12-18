@@ -4,7 +4,8 @@ layout: tuto
 slug: "transformer-mcd-complet-mld"
 permalink: /tutos/:slug/normal
 tuto_id: "T.112.153"
-type: "classique"
+type: "tuto-sequence"
+etape: 5002
 version: "normal"
 ua: "UA.112.15"
 nav_order: 12

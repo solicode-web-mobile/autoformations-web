@@ -4,7 +4,8 @@ layout: tuto
 slug: "decouper-sprint-sous-taches"
 permalink: /tutos/:slug/
 tuto_id: "T.152.231"
-type: "classique"
+type: "tuto-isole"
+etape: 5100
 version: "normal"
 ua: "UA.152.23"
 domain: "D.152.2"
@@ -62,12 +63,12 @@ Un découpage professionnel se termine **toujours** par une action de contrôle 
 
 ## 3. Pratique & Réalisation Guidée
 
-Dans ce sprint S5, vous devez afficher dynamiquement les articles du Blog à partir d'un fichier de données PHP. Vous allez découper cette mission en 4 sous-tâches ordonnées.
+Dans ce sprint S5, vous devez afficher dynamiquement les articles du Blog à partir d'un fichier de données JSON. Vous allez découper cette mission en 4 sous-tâches ordonnées.
 
 ### 3.1. Lire la mission globale du sprint S5
 
 > **Mission S5 :**  
-> Créer une page PHP modulaire qui charge une liste d'articles stockée dans un tableau et l'affiche proprement dans la page d'accueil.
+> Créer une page PHP modulaire qui charge une liste d'articles stockée dans un fichier JSON et l'affiche proprement dans la page d'accueil.
 
 ### 3.2. Construire le plan de travail découpé
 
@@ -75,10 +76,10 @@ Remplissez le tableau des 4 sous-tâches en précisant pour chacune l'action, le
 
 | Étape | Intitulé technique de l'action | Fichier cible | Condition pour passer à l'étape suivante |
 | :-: | :--- | :--- | :--- |
-| **1** | Déclarer le tableau d'articles en PHP | `data/articles.php` | Le fichier contient un tableau `$articles` avec 3 entrées valides. |
-| **2** | Écrire la fonction de formatage d'un article | `includes/functions.php` | La fonction prend un article en paramètre et renvoie du HTML propre. |
-| **3** | Inclure les données et boucler dans la page | `index.php` | La boucle `foreach` parcourt le tableau sans erreur de syntaxe. |
-| **4** | Recette visuelle et test dans le navigateur | Navigateur Web | Les 3 articles apparaissent à l'écran avec leur titre et résumé. |
+| **1** | Structurer la liste d'articles au format JSON | `src/data/articles.json` | Le fichier JSON contient la collection des articles valide. |
+| **2** | Écrire la fonction de lecture des articles | `src/fonctions.php` | La fonction `get_derniers_articles()` lit et décode le fichier JSON sans erreur. |
+| **3** | Inclure le module et boucler dans la vue | `src/index.php` | `require_once 'fonctions.php'` alimente `$articles` puis charge `index-template.php`. |
+| **4** | Recette visuelle et test dans le navigateur | Navigateur Web | Les articles apparaissent à l'écran avec leur titre et résumé sans erreur PHP. |
 
 Chaque étape est autonome : vous terminez et testez l'étape 1 avant d'écrire la moindre ligne de code pour l'étape 2.
 

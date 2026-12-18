@@ -4,7 +4,8 @@ layout: tuto
 slug: "transformer-algorithmes-fonctions"
 permalink: /tutos/:slug/
 tuto_id: "T.121.145"
-type: "algorithme"
+type: "tuto-isole"
+etape: 5024
 version: "normal"
 ua: "UA.121.14"
 nav_order: 5

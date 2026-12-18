@@ -4,7 +4,8 @@ layout: tuto
 slug: "securite-commit"
 permalink: /tutos/securite-commit/
 tuto_id: "T.151.131"
-type: "classique"
+type: "tuto-sequence"
+etape: 5080
 version: "normal"
 ua: "UA.151.13"
 domain: "D.151.1"

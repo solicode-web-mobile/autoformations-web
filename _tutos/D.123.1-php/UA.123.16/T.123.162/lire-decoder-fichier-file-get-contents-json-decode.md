@@ -5,6 +5,8 @@ sous_titre: "Charger dynamiquement des données persistées depuis le système d
 slug: "lire-decoder-fichier-file-get-contents-json-decode"
 permalink: /tutos/lire-decoder-fichier-file-get-contents-json-decode/
 tuto_id: "T.123.162"
+type: "tuto-sequence"
+etape: 5061
 version: "normal"
 ua: "UA.123.16"
 nav_order: 2

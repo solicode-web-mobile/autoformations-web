@@ -4,7 +4,8 @@ layout: tuto
 slug: "creer-appeler-fonction"
 permalink: /tutos/:slug/
 tuto_id: "T.121.142"
-type: "classique"
+type: "tuto-isole"
+etape: 5021
 version: "normal"
 ua: "UA.121.14"
 nav_order: 2

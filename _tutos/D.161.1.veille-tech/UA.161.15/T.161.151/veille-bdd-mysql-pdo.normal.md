@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-bdd-mysql-pdo"
 permalink: /tutos/:slug/
 tuto_id: "T.161.151"
+type: "tuto-isole"
+etape: 5120
 version: "normal"
 ua: "UA.161.15"
 nav_order: 1

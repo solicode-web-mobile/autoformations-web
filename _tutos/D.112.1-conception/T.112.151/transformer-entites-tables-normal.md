@@ -4,7 +4,8 @@ layout: tuto
 slug: "transformer-entites-tables"
 permalink: /tutos/:slug/normal
 tuto_id: "T.112.151"
-type: "classique"
+type: "tuto-sequence"
+etape: 5000
 version: "normal"
 ua: "UA.112.15"
 nav_order: 10

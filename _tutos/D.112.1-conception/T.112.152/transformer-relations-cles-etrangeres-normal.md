@@ -4,7 +4,8 @@ layout: tuto
 slug: "transformer-relations-cles-etrangeres"
 permalink: /tutos/:slug/normal
 tuto_id: "T.112.152"
-type: "classique"
+type: "tuto-sequence"
+etape: 5001
 version: "normal"
 ua: "UA.112.15"
 nav_order: 11

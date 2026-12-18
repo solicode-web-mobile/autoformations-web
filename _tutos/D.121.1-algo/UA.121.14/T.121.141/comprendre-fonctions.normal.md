@@ -4,7 +4,8 @@ layout: tuto
 slug: "comprendre-fonctions"
 permalink: /tutos/:slug/
 tuto_id: "T.121.141"
-type: "classique"
+type: "tuto-isole"
+etape: 5020
 version: "normal"
 ua: "UA.121.14"
 nav_order: 1

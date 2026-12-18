@@ -5,6 +5,8 @@ sous_titre: "Séparer physiquement les données du code dans un fichier externe"
 slug: "structurer-collection-format-json"
 permalink: /tutos/structurer-collection-format-json/
 tuto_id: "T.123.161"
+type: "tuto-sequence"
+etape: 5060
 version: "normal"
 ua: "UA.123.16"
 nav_order: 1

@@ -4,7 +4,8 @@ layout: tuto
 slug: "combiner-plusieurs-fonctions"
 permalink: /tutos/:slug/
 tuto_id: "T.121.146"
-type: "algorithme"
+type: "tuto-isole"
+etape: 5025
 version: "normal"
 ua: "UA.121.14"
 nav_order: 6

@@ -5,6 +5,8 @@ sous_titre: "Alléger le fichier principal en séparant la logique métier de l'
 slug: "inclure-module-externe-require-once"
 permalink: /tutos/inclure-module-externe-require-once/
 tuto_id: "T.123.153"
+type: "tuto-sequence"
+etape: 5042
 version: "normal"
 ua: "UA.123.15"
 nav_order: 3

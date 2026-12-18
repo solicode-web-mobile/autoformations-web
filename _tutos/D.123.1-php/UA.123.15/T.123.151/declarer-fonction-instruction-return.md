@@ -5,6 +5,8 @@ sous_titre: "Encapsuler la production de données dans une fonction réutilisabl
 slug: "declarer-fonction-instruction-return"
 permalink: /tutos/declarer-fonction-instruction-return/
 tuto_id: "T.123.151"
+type: "tuto-sequence"
+etape: 5040
 version: "normal"
 ua: "UA.123.15"
 nav_order: 1
