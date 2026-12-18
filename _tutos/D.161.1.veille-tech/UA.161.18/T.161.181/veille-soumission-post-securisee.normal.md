@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-soumission-post-securisee"
 permalink: /tutos/:slug/
 tuto_id: "T.161.181"
+type: "tuto-isole"
+etape: 8180
 version: "normal"
 ua: "UA.161.18"
 nav_order: 1

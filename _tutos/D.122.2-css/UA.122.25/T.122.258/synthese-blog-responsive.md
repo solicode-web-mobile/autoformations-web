@@ -4,7 +4,8 @@ layout: tuto
 slug: "synthese-blog-responsive"
 permalink: /tutos/synthese-blog-responsive/
 tuto_id: "T.122.258"
-type: "classique"
+type: "tuto-sequence"
+etape: 12007
 version: "normal"
 ua: "UA.122.25"
 nav_order: 8

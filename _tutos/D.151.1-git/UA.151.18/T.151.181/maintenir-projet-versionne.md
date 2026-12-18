@@ -4,7 +4,8 @@ layout: tuto
 slug: "maintenir-projet-versionne"
 permalink: /tutos/:slug/
 tuto_id: "T.151.181"
-type: "classique"
+type: "tuto-sequence"
+etape: 10060
 version: "normal"
 simplified: true
 ua: "UA.151.18"

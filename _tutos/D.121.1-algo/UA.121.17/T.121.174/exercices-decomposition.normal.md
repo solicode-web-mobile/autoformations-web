@@ -4,7 +4,8 @@ layout: tuto
 slug: "exercices-decomposition"
 permalink: /tutos/:slug/
 tuto_id: "T.121.174"
-type: "classique"
+type: "tuto-isole"
+etape: 9003
 version: "normal"
 ua: "UA.121.17"
 nav_order: 4

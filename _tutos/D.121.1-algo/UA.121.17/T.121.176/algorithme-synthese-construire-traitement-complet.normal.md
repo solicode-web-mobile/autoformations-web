@@ -4,7 +4,8 @@ layout: tuto
 slug: "algorithme-synthese-construire-traitement-complet"
 permalink: /tutos/:slug/
 tuto_id: "T.121.176"
-type: "algorithme"
+type: "tuto-isole"
+etape: 9005
 version: "normal"
 ua: "UA.121.17"
 nav_order: 6

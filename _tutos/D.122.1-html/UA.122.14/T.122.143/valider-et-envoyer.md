@@ -4,7 +4,8 @@ layout: tuto
 slug: "valider-et-envoyer"
 permalink: /tutos/:slug/
 tuto_id: "T.122.143"
-type: "classique"
+type: "tuto-sequence"
+etape: 8022
 version: "normal"
 ua: "UA.122.13"
 nav_order: 3

@@ -4,11 +4,10 @@ layout: tuto
 slug: "construire-un-tableau-de-donnees-admin"
 permalink: /tutos/construire-un-tableau-de-donnees-admin/
 tuto_id: "T.122.151"
-type: "classique"
+type: "tuto-sequence"
 version: "normal"
-ua: "UA.122.14"
+ua: "UA.122.15"
 nav_order: 1
-data_html: ""
 data_html: |
   <!DOCTYPE html>
   <html lang="fr">

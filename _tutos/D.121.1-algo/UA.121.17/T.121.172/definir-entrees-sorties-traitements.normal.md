@@ -4,7 +4,8 @@ layout: tuto
 slug: "definir-entrees-sorties-traitements"
 permalink: /tutos/:slug/
 tuto_id: "T.121.172"
-type: "classique"
+type: "tuto-isole"
+etape: 9001
 version: "normal"
 ua: "UA.121.17"
 nav_order: 2

@@ -4,7 +4,8 @@ layout: tuto
 slug: "comprendre-decomposition-probleme"
 permalink: /tutos/:slug/
 tuto_id: "T.121.171"
-type: "classique"
+type: "tuto-isole"
+etape: 9000
 version: "normal"
 ua: "UA.121.17"
 nav_order: 1

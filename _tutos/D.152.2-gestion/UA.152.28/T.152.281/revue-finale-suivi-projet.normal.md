@@ -4,7 +4,8 @@ layout: tuto
 slug: "revue-finale-suivi-projet"
 permalink: /tutos/:slug/
 tuto_id: "T.152.281"
-type: "classique"
+type: "tuto-isole"
+etape: 10080
 version: "normal"
 ua: "UA.152.28"
 domain: "D.152.2"

@@ -4,7 +4,8 @@ layout: tuto
 slug: "adapter-conteneur-espacements"
 permalink: /tutos/adapter-conteneur-espacements/
 tuto_id: "T.122.254"
-type: "classique"
+type: "tuto-sequence"
+etape: 12003
 version: "normal"
 ua: "UA.122.25"
 nav_order: 4

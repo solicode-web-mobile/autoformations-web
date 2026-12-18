@@ -4,7 +4,8 @@ layout: tuto
 slug: "decouvrir-media-queries"
 permalink: /tutos/decouvrir-media-queries/
 tuto_id: "T.122.253"
-type: "classique"
+type: "tuto-sequence"
+etape: 12002
 version: "normal"
 ua: "UA.122.25"
 nav_order: 3

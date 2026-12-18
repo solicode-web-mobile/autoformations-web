@@ -4,7 +4,8 @@ layout: tuto
 slug: "adapter-cartes-mobile"
 permalink: /tutos/adapter-cartes-mobile/
 tuto_id: "T.122.255"
-type: "classique"
+type: "tuto-sequence"
+etape: 12004
 version: "normal"
 ua: "UA.122.25"
 nav_order: 5

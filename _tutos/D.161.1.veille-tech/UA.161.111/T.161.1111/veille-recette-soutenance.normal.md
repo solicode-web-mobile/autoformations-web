@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-recette-soutenance"
 permalink: /tutos/:slug/
 tuto_id: "T.161.1111"
+type: "tuto-isole"
+etape: 11080
 version: "normal"
 ua: "UA.161.111"
 nav_order: 1

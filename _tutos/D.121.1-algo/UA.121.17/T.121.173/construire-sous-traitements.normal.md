@@ -4,7 +4,8 @@ layout: tuto
 slug: "construire-sous-traitements"
 permalink: /tutos/:slug/
 tuto_id: "T.121.173"
-type: "classique"
+type: "tuto-isole"
+etape: 9002
 version: "normal"
 ua: "UA.121.17"
 nav_order: 3

@@ -4,7 +4,8 @@ layout: tuto
 slug: "saisir-et-nommer-les-donnees"
 permalink: /tutos/:slug/
 tuto_id: "T.122.142"
-type: "classique"
+type: "tuto-sequence"
+etape: 8021
 version: "normal"
 ua: "UA.122.13"
 nav_order: 2

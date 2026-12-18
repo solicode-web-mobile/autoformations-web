@@ -4,7 +4,8 @@ layout: tuto
 slug: "preparer-le-formulaire"
 permalink: /tutos/:slug/
 tuto_id: "T.122.141"
-type: "classique"
+type: "tuto-sequence"
+etape: 8020
 version: "normal"
 ua: "UA.122.13"
 nav_order: 1

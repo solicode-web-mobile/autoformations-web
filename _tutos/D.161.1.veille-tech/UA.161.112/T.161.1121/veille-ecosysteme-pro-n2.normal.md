@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-ecosysteme-pro-n2"
 permalink: /tutos/:slug/
 tuto_id: "T.161.1121"
+type: "tuto-isole"
+etape: 12020
 version: "normal"
 ua: "UA.161.112"
 nav_order: 1

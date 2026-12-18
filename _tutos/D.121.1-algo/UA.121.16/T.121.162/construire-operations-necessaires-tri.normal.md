@@ -4,7 +4,8 @@ layout: tuto
 slug: "construire-operations-tri"
 permalink: /tutos/:slug/
 tuto_id: "T.121.162"
-type: "classique"
+type: "tuto-isole"
+etape: 8001
 version: "normal"
 ua: "UA.121.16"
 nav_order: 2

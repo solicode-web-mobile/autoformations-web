@@ -4,7 +4,8 @@ layout: tuto
 slug: "compte-rendu-avancement-tuteur"
 permalink: /tutos/:slug/
 tuto_id: "T.152.271"
-type: "classique"
+type: "tuto-isole"
+etape: 9160
 version: "normal"
 ua: "UA.152.27"
 domain: "D.152.2"
@@ -60,8 +61,8 @@ Dans ce sprint S9, vous développez la gestion complète des articles dans l'adm
 ### 3.1. Faire le bilan de sa journée de développement
 
 Pendant la journée, vous avez :
-- Créé le formulaire d'ajout d'article `admin/form-article.php` avec les champs titre, contenu et catégorie.
-- Écrit le traitement POST `admin/enregistrer-article.php` pour sauvegarder l'article en base de données.
+- Créé le formulaire d'ajout d'article `src/admin/articles/form-template.php` avec les champs titre, contenu et catégorie.
+- Écrit le traitement POST `src/admin/articles/form.php` pour sauvegarder l'article en base de données.
 - Rencontré une difficulté sur l'upload de l'image de couverture qui n'enregistre pas le bon chemin de dossier.
 
 ### 3.2. Rédiger le compte-rendu en Markdown
@@ -76,14 +77,14 @@ Rédigez le message synthétique structuré :
 **Sprint :** S9 — CRUD Articles Admin  
 
 ### 1. Ce que j'ai réalisé aujourd'hui
-- Création de la vue formulaire `admin/form-article.php` (champs titre, catégorie et zone de texte).
-- Écriture du script d'insertion `admin/enregistrer-article.php` avec requête préparée PDO.
+- Création de la vue formulaire `src/admin/articles/form-template.php` (champs titre, catégorie et zone de texte).
+- Écriture du script d'insertion `src/admin/articles/form.php` avec requête préparée PDO.
 - Test d'insertion validé : 2 articles de test enregistrés avec succès dans MySQL.
 - Code commité et poussé sur la branche `sprint-9`.
 
 ### 2. Ce qui est prévu demain
-- Traiter l'upload de l'image d'illustration de l'article vers le dossier `uploads/`.
-- Construire la page de liste des articles dans le tableau de bord admin (`admin/liste-articles.php`).
+- Traiter l'upload de l'image d'illustration de l'article vers le dossier `src/images/`.
+- Construire la page de liste des articles dans le tableau de bord admin (`src/admin/articles/liste.php`).
 
 ### 3. Difficultés / Points d'alerte
 - L'image est bien envoyée dans `$_FILES`, mais la fonction `move_uploaded_file()` échoue en raison d'un problème de droits d'accès sur le dossier `uploads/`. Si le problème persiste demain matin après 20 minutes, j'enverrai un message SOS.

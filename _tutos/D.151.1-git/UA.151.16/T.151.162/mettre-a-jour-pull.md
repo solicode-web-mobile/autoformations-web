@@ -4,7 +4,8 @@ layout: tuto
 slug: "mettre-a-jour-pull"
 permalink: /tutos/:slug/
 tuto_id: "T.151.162"
-type: "classique"
+type: "tuto-sequence"
+etape: 8141
 version: "normal"
 simplified: true
 ua: "UA.151.16"

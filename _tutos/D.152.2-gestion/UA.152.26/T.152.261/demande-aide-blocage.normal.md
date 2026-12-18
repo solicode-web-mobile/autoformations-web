@@ -4,7 +4,8 @@ layout: tuto
 slug: "demande-aide-blocage"
 permalink: /tutos/:slug/
 tuto_id: "T.152.261"
-type: "classique"
+type: "tuto-isole"
+etape: 8160
 version: "normal"
 ua: "UA.152.26"
 domain: "D.152.2"
@@ -57,14 +58,14 @@ Pour qu'une autre personne puisse vous aider, votre message doit contenir 4 rép
 
 ## 3. Pratique & Réalisation Guidée
 
-Dans ce sprint S8, vous développez l'ajout d'une nouvelle catégorie d'article dans l'espace administration (`admin/ajouter-categorie.php`).
+Dans ce sprint S8, vous développez l'ajout d'une nouvelle catégorie d'article dans l'espace administration (`src/admin/categories/form.php`).
 
 ### 3.1. Identifier la situation de blocage
 
 Lors de la soumission de votre formulaire, le message suivant s'affiche à l'écran :
 ```text
 Fatal error: Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 
-1048 Column 'nom' cannot be null in /admin/ajouter-categorie.php on line 24
+1048 Column 'nom' cannot be null in /src/admin/categories/form.php on line 24
 ```
 Vous avez relu votre code, vérifié la table MySQL, mais vous ne comprenez pas pourquoi la colonne `nom` reçoit une valeur vide. Vous avez atteint les 20 minutes de recherche.
 
@@ -74,7 +75,7 @@ Ouvrez un fichier texte et rédigez votre demande selon les 4 points imposés :
 
 ```markdown
 ### 1. Ce que je souhaite accomplir
-Insérer une nouvelle catégorie dans la table `categories` depuis le formulaire `admin/ajouter-categorie.php`.
+Insérer une nouvelle catégorie dans la table `categories` depuis le formulaire `src/admin/categories/form.php`.
 
 ### 2. Ce qui se produit actuellement
 L'insertion échoue avec l'erreur PDO :

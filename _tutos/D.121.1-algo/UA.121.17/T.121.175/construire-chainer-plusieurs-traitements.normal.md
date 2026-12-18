@@ -4,7 +4,8 @@ layout: tuto
 slug: "construire-chainer-plusieurs-traitements"
 permalink: /tutos/:slug/
 tuto_id: "T.121.175"
-type: "classique"
+type: "tuto-isole"
+etape: 9004
 version: "normal"
 ua: "UA.121.17"
 nav_order: 5

@@ -4,7 +4,8 @@ layout: tuto
 slug: "partager-github"
 permalink: /tutos/:slug/
 tuto_id: "T.151.161"
-type: "classique"
+type: "tuto-sequence"
+etape: 8140
 version: "normal"
 simplified: true
 ua: "UA.151.16"

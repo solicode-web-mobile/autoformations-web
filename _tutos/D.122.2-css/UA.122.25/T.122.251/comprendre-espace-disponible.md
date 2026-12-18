@@ -4,7 +4,8 @@ layout: tuto
 slug: "comprendre-espace-disponible"
 permalink: /tutos/comprendre-espace-disponible/
 tuto_id: "T.122.251"
-type: "classique"
+type: "tuto-sequence"
+etape: 12000
 version: "normal"
 ua: "UA.122.25"
 nav_order: 1

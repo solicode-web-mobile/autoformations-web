@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-sessions-hachage-bcrypt"
 permalink: /tutos/:slug/
 tuto_id: "T.161.191"
+type: "tuto-isole"
+etape: 9180
 version: "normal"
 ua: "UA.161.19"
 nav_order: 1

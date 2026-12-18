@@ -4,7 +4,8 @@ layout: tuto
 slug: "dimensions-relatives-css"
 permalink: /tutos/dimensions-relatives-css/
 tuto_id: "T.122.252"
-type: "classique"
+type: "tuto-sequence"
+etape: 12001
 version: "normal"
 ua: "UA.122.25"
 nav_order: 2
