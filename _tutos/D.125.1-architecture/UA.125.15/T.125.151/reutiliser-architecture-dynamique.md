@@ -4,7 +4,8 @@ layout: tuto
 slug: "reutiliser-architecture-dynamique"
 permalink: /tutos/reutiliser-architecture-dynamique/
 tuto_id: "T.125.151"
-type: "classique"
+type: "tuto-sequence"
+etape: 7120
 version: "normal"
 ua: "UA.125.15"
 nav_order: 1

@@ -5,6 +5,8 @@ sous_titre: "Piloter la palette de couleurs depuis :root et structurer les feuil
 slug: "centraliser-charte-graphique-variables-css"
 permalink: /tutos/centraliser-charte-graphique-variables-css/
 tuto_id: "T.122.243"
+type: "tuto-sequence"
+etape: 7022
 version: "normal"
 ua: "UA.122.24"
 nav_order: 3

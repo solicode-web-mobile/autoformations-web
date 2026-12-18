@@ -4,7 +4,8 @@ layout: tuto
 slug: "algorithme-synthese-analyser-collection"
 permalink: /tutos/:slug/
 tuto_id: "T.121.156"
-type: "classique"
+type: "tuto-isole"
+etape: 7005
 version: "normal"
 ua: "UA.121.15"
 nav_order: 6

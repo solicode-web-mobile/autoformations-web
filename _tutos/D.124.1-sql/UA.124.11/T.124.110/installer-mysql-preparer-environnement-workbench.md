@@ -5,6 +5,8 @@ sous_titre: "Installer MySQL Server comme service Windows, configurer le mot de 
 slug: "installer-mysql-preparer-environnement-workbench"
 permalink: /tutos/installer-mysql-preparer-environnement-workbench/
 tuto_id: "T.124.110"
+type: "tuto-isole"
+etape: 6000
 version: "normal"
 ua: "UA.124.11"
 nav_order: 1

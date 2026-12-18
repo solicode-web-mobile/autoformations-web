@@ -4,7 +4,8 @@ layout: tuto
 slug: "traquer-anomalie-php"
 permalink: /tutos/traquer-anomalie-php/
 tuto_id: "T.125.222"
-type: "classique"
+type: "tuto-sequence"
+etape: 6101
 version: "normal"
 ua: "UA.125.22"
 domain: "D.125.2"

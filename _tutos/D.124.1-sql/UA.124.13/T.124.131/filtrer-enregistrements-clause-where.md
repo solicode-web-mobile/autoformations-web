@@ -5,6 +5,8 @@ sous_titre: "Restreindre une sélection SQL à un enregistrement ou un groupe d'
 slug: "filtrer-enregistrements-clause-where"
 permalink: /tutos/filtrer-enregistrements-clause-where/
 tuto_id: "T.124.131"
+type: "tuto-sequence"
+etape: 7080
 version: "normal"
 ua: "UA.124.13"
 nav_order: 1

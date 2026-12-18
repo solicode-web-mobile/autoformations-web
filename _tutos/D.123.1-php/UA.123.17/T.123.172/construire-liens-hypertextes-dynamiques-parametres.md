@@ -5,6 +5,8 @@ sous_titre: "Raccorder la navigation entre toutes les pages publiques via des UR
 slug: "construire-liens-hypertextes-dynamiques-parametres"
 permalink: /tutos/construire-liens-hypertextes-dynamiques-parametres/
 tuto_id: "T.123.172"
+type: "tuto-sequence"
+etape: 7061
 version: "normal"
 ua: "UA.123.17"
 nav_order: 2

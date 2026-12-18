@@ -4,7 +4,8 @@ layout: tuto
 slug: "tableau-kanban-suivi"
 permalink: /tutos/:slug/
 tuto_id: "T.152.241"
-type: "classique"
+type: "tuto-isole"
+etape: 6140
 version: "normal"
 ua: "UA.152.24"
 domain: "D.152.2"
@@ -77,7 +78,7 @@ Dans ce sprint S6, vous devez connecter le Blog personnel à une base de donnée
 
 Les 4 tâches techniques identifiées pour le sprint sont :
 - Tâche 1 : Écrire le script de création de la table `articles` dans MySQL.
-- Tâche 2 : Configurer le fichier de connexion `config/db.php` avec PDO.
+- Tâche 2 : Configurer le fichier de connexion `src/db.php` avec PDO.
 - Tâche 3 : Réaliser la requête `SELECT * FROM articles` en PHP.
 - Tâche 4 : Tester l'affichage dynamique des articles dans le navigateur.
 
@@ -87,7 +88,7 @@ Créez un tableau structuré avec les 3 colonnes :
 
 | À faire | En cours | Terminé |
 | :--- | :--- | :--- |
-| - Tâche 2 : Connexion PDO (`config/db.php`)<br/>- Tâche 3 : Requête `SELECT`<br/>- Tâche 4 : Recette navigateur | **- Tâche 1 : Script SQL de la table `articles`** | *(Aucune tâche pour l'instant)* |
+| - Tâche 2 : Connexion PDO (`src/db.php`)<br/>- Tâche 3 : Requête `SELECT`<br/>- Tâche 4 : Recette navigateur | **- Tâche 1 : Script SQL de la table `articles`** | *(Aucune tâche pour l'instant)* |
 
 ### 3.3. Faire vivre le tableau au fil de la séance
 
@@ -96,7 +97,7 @@ Créez un tableau structuré avec les 3 colonnes :
 
 | À faire | En cours | Terminé |
 | :--- | :--- | :--- |
-| - Tâche 3 : Requête `SELECT`<br/>- Tâche 4 : Recette navigateur | **- Tâche 2 : Connexion PDO (`config/db.php`)** | - Tâche 1 : Script SQL de la table `articles` ✅ |
+| - Tâche 3 : Requête `SELECT`<br/>- Tâche 4 : Recette navigateur | **- Tâche 2 : Connexion PDO (`src/db.php`)** | - Tâche 1 : Script SQL de la table `articles` ✅ |
 
 En procédant ainsi, votre formateur sait immédiatement sur quoi vous travaillez sans avoir besoin de vous interrompre.
 

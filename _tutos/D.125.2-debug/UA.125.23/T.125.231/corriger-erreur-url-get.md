@@ -4,7 +4,8 @@ layout: tuto
 slug: "corriger-erreur-url-get"
 permalink: /tutos/corriger-erreur-url-get/
 tuto_id: "T.125.231"
-type: "classique"
+type: "tuto-sequence"
+etape: 7140
 version: "normal"
 ua: "UA.125.23"
 domain: "D.125.2"

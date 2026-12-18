@@ -5,6 +5,8 @@ sous_titre: "Réduire les répétitions dans la feuille CSS et exploiter la tran
 slug: "mutualiser-regles-selecteurs-groupes-heritage"
 permalink: /tutos/mutualiser-regles-selecteurs-groupes-heritage/
 tuto_id: "T.122.241"
+type: "tuto-sequence"
+etape: 7020
 version: "normal"
 ua: "UA.122.24"
 nav_order: 1

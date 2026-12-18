@@ -4,7 +4,8 @@ layout: tuto
 slug: "isoler-acces-bdd"
 permalink: /tutos/isoler-acces-bdd/
 tuto_id: "T.125.141"
-type: "classique"
+type: "tuto-sequence"
+etape: 6080
 version: "normal"
 ua: "UA.125.14"
 nav_order: 1

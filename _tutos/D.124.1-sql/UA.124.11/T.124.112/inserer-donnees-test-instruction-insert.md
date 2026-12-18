@@ -5,6 +5,8 @@ sous_titre: "Peupler les tables de la base avec un jeu d'enregistrements d'essai
 slug: "inserer-donnees-test-instruction-insert"
 permalink: /tutos/inserer-donnees-test-instruction-insert/
 tuto_id: "T.124.112"
+type: "tuto-sequence"
+etape: 6002
 version: "normal"
 ua: "UA.124.11"
 nav_order: 3

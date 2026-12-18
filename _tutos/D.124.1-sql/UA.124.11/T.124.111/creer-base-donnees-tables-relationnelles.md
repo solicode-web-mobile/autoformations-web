@@ -5,6 +5,8 @@ sous_titre: "Matérialiser physiquement le schéma relationnel avec clés primai
 slug: "creer-base-donnees-tables-relationnelles"
 permalink: /tutos/creer-base-donnees-tables-relationnelles/
 tuto_id: "T.124.111"
+type: "tuto-sequence"
+etape: 6001
 version: "normal"
 ua: "UA.124.11"
 nav_order: 2

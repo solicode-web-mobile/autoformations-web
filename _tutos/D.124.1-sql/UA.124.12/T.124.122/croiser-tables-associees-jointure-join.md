@@ -5,6 +5,8 @@ sous_titre: "Lier deux tables relationnelles, utiliser des alias et composer la 
 slug: "croiser-tables-associees-jointure-join"
 permalink: /tutos/croiser-tables-associees-jointure-join/
 tuto_id: "T.124.122"
+type: "tuto-sequence"
+etape: 6021
 version: "normal"
 ua: "UA.124.12"
 nav_order: 2

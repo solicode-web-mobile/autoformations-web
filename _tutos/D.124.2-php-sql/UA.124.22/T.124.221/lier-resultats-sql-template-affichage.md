@@ -5,6 +5,8 @@ sous_titre: "Injecter les données de la base dans l'interface et valider le ren
 slug: "lier-resultats-sql-template-affichage"
 permalink: /tutos/lier-resultats-sql-template-affichage/
 tuto_id: "T.124.221"
+type: "tuto-sequence"
+etape: 6060
 version: "normal"
 ua: "UA.124.22"
 nav_order: 1

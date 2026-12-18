@@ -4,7 +4,8 @@ layout: tuto
 slug: "construire-solution-plusieurs-traitements"
 permalink: /tutos/:slug/
 tuto_id: "T.121.155"
-type: "classique"
+type: "tuto-isole"
+etape: 7004
 version: "normal"
 ua: "UA.121.15"
 nav_order: 5

@@ -5,6 +5,8 @@ sous_titre: "Intercepter, vérifier l'existence et transtyper un identifiant tra
 slug: "recevoir-valider-parametre-url-get"
 permalink: /tutos/recevoir-valider-parametre-url-get/
 tuto_id: "T.123.171"
+type: "tuto-sequence"
+etape: 7060
 version: "normal"
 ua: "UA.123.17"
 nav_order: 1

@@ -5,6 +5,8 @@ sous_titre: "Centraliser l'accès à la base de données dans un module réutili
 slug: "initialiser-connexion-securisee-pdo"
 permalink: /tutos/initialiser-connexion-securisee-pdo/
 tuto_id: "T.124.211"
+type: "tuto-sequence"
+etape: 6040
 version: "normal"
 ua: "UA.124.21"
 nav_order: 1

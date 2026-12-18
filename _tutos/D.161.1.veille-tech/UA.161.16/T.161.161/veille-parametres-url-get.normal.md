@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-parametres-url-get"
 permalink: /tutos/:slug/
 tuto_id: "T.161.161"
+type: "tuto-isole"
+etape: 6160
 version: "normal"
 ua: "UA.161.16"
 nav_order: 1

@@ -4,7 +4,8 @@ layout: tuto
 slug: "comprendre-probleme-algorithmique"
 permalink: /tutos/:slug/
 tuto_id: "T.121.151"
-type: "classique"
+type: "tuto-isole"
+etape: 7000
 version: "normal"
 ua: "UA.121.15"
 nav_order: 1

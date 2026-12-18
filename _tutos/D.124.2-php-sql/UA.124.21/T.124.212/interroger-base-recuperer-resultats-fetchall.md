@@ -5,6 +5,8 @@ sous_titre: "Exécuter la requête SQL depuis PHP et extraire les données en m�
 slug: "interroger-base-recuperer-resultats-fetchall"
 permalink: /tutos/interroger-base-recuperer-resultats-fetchall/
 tuto_id: "T.124.212"
+type: "tuto-sequence"
+etape: 6041
 version: "normal"
 ua: "UA.124.21"
 nav_order: 2

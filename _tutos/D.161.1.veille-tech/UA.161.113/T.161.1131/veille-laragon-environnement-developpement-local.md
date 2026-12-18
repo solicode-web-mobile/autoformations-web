@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-laragon-environnement-developpement-local"
 permalink: /tutos/:slug/
 tuto_id: "T.161.1131"
+type: "tuto-isole"
+etape: 6180
 version: "normal"
 ua: "UA.161.113"
 nav_order: 1

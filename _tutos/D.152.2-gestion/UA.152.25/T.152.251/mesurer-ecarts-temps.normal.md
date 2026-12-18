@@ -4,7 +4,8 @@ layout: tuto
 slug: "mesurer-ecarts-temps"
 permalink: /tutos/:slug/
 tuto_id: "T.152.251"
-type: "classique"
+type: "tuto-isole"
+etape: 7180
 version: "normal"
 ua: "UA.152.25"
 domain: "D.152.2"
@@ -61,7 +62,7 @@ Lorsqu'un retard survient, analysez toujours la cause :
 
 ## 3. Pratique & Réalisation Guidée
 
-Dans ce sprint S7, vous devez créer le filtre par catégorie pour les articles du Blog (`filtre.php`). Vous allez comparer votre prévision avec vos temps réels.
+Dans ce sprint S7, vous devez créer le filtre par catégorie pour les articles du Blog (`src/categories.php`). Vous allez comparer votre prévision avec vos temps réels.
 
 ### 3.1. Relever les durées constatées
 

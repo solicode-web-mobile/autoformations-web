@@ -5,6 +5,8 @@ sous_titre: "Conditionner l'extraction de plusieurs enregistrements selon un cri
 slug: "extraire-collection-filtree-prepare-fetchall"
 permalink: /tutos/extraire-collection-filtree-prepare-fetchall/
 tuto_id: "T.124.232"
+type: "tuto-sequence"
+etape: 7101
 version: "normal"
 ua: "UA.124.23"
 nav_order: 2

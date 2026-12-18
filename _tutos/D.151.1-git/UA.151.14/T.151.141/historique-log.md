@@ -4,7 +4,8 @@ layout: tuto
 slug: "historique-log"
 permalink: /tutos/historique-log/
 tuto_id: "T.151.141"
-type: "classique"
+type: "tuto-sequence"
+etape: 6120
 version: "normal"
 ua: "UA.151.14"
 domain: "D.151.1"

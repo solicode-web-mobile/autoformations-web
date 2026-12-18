@@ -4,7 +4,8 @@ layout: tuto
 slug: "identifier-donnees-regles"
 permalink: /tutos/:slug/
 tuto_id: "T.121.152"
-type: "classique"
+type: "tuto-isole"
+etape: 7001
 version: "normal"
 ua: "UA.121.15"
 nav_order: 2

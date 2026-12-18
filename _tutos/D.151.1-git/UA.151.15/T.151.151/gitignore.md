@@ -4,7 +4,8 @@ layout: tuto
 slug: "creer-gitignore"
 permalink: /tutos/:slug/
 tuto_id: "T.151.151"
-type: "classique"
+type: "tuto-sequence"
+etape: 7160
 version: "normal"
 simplified: true
 ua: "UA.151.15"

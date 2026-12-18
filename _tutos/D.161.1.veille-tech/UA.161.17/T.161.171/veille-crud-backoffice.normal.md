@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-crud-backoffice"
 permalink: /tutos/:slug/
 tuto_id: "T.161.171"
+type: "tuto-isole"
+etape: 7200
 version: "normal"
 ua: "UA.161.17"
 nav_order: 1

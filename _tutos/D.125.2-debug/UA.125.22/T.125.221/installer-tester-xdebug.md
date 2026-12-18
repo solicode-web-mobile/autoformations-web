@@ -4,7 +4,8 @@ layout: tuto
 slug: "installer-tester-xdebug"
 permalink: /tutos/installer-tester-xdebug/
 tuto_id: "T.125.221"
-type: "classique"
+type: "tuto-isole"
+etape: 6100
 version: "normal"
 ua: "UA.125.22"
 domain: "D.125.2"

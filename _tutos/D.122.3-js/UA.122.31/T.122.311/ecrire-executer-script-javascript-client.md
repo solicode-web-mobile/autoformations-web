@@ -5,6 +5,8 @@ sous_titre: "Lier un fichier JavaScript externe et valider son exécution dans l
 slug: "ecrire-executer-script-javascript-client"
 permalink: /tutos/ecrire-executer-script-javascript-client/
 tuto_id: "T.122.311"
+type: "tuto-sequence"
+etape: 7040
 version: "normal"
 ua: "UA.122.31"
 nav_order: 1

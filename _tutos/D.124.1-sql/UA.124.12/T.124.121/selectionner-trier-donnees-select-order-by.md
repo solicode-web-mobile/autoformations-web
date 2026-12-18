@@ -5,6 +5,8 @@ sous_titre: "Extraire des colonnes ciblées, ordonner chronologiquement et restr
 slug: "selectionner-trier-donnees-select-order-by"
 permalink: /tutos/selectionner-trier-donnees-select-order-by/
 tuto_id: "T.124.121"
+type: "tuto-sequence"
+etape: 6020
 version: "normal"
 ua: "UA.124.12"
 nav_order: 1
