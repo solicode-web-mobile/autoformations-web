@@ -5,7 +5,7 @@ slug: "separer-public-admin"
 permalink: /tutos/separer-public-admin/
 tuto_id: "T.125.161"
 type: "tuto-sequence"
-etape: 8120
+etape: 8010
 version: "normal"
 ua: "UA.125.16"
 nav_order: 1

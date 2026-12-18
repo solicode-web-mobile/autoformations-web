@@ -5,7 +5,7 @@ slug: "demande-aide-blocage"
 permalink: /tutos/:slug/
 tuto_id: "T.152.261"
 type: "tuto-isole"
-etape: 8160
+etape: 8100
 version: "normal"
 ua: "UA.152.26"
 domain: "D.152.2"
