@@ -4,7 +4,8 @@ layout: tuto
 slug: "determiner-relations-cardinalites"
 permalink: /tutos/:slug/normal
 tuto_id: "T.112.141"
-type: "classique"
+type: "tuto-sequence"
+etape: 4000
 version: "normal"
 ua: "UA.112.14"
 nav_order: 8

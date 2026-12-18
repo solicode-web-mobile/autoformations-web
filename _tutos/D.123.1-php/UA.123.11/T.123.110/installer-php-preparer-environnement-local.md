@@ -5,6 +5,8 @@ sous_titre: "Valider l'installation de PHP et la préparation de l'environnement
 slug: "installer-php-preparer-environnement-local"
 permalink: /tutos/installer-php-preparer-environnement-local/
 tuto_id: "T.123.110"
+type: "tuto-isole"
+etape: 4020
 version: "normal"
 ua: "UA.123.11"
 nav_order: 1

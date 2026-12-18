@@ -5,6 +5,8 @@ sous_titre: "Générer dynamiquement une liste d'éléments sécurisés"
 slug: "parcourir-collection-boucle-foreach"
 permalink: /tutos/parcourir-collection-boucle-foreach/
 tuto_id: "T.123.122"
+type: "tuto-sequence"
+etape: 4041
 version: "normal"
 ua: "UA.123.12"
 nav_order: 2

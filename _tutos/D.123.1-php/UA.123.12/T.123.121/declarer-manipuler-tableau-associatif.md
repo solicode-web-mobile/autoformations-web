@@ -5,6 +5,8 @@ sous_titre: "Modéliser et stocker une collection de données en mémoire"
 slug: "declarer-manipuler-tableau-associatif"
 permalink: /tutos/declarer-manipuler-tableau-associatif/
 tuto_id: "T.123.121"
+type: "tuto-sequence"
+etape: 4040
 version: "normal"
 ua: "UA.123.12"
 nav_order: 1

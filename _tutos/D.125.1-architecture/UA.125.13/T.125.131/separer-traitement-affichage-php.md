@@ -4,7 +4,8 @@ layout: tuto
 slug: "separer-traitement-affichage-php"
 permalink: /tutos/separer-traitement-affichage-php/
 tuto_id: "T.125.131"
-type: "classique"
+type: "tuto-sequence"
+etape: 4060
 version: "normal"
 ua: "UA.125.13"
 nav_order: 1

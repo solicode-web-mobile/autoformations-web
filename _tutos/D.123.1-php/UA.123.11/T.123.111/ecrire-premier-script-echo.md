@@ -5,6 +5,8 @@ sous_titre: "Démarrage rapide sur la syntaxe PHP élémentaire"
 slug: "ecrire-premier-script-echo"
 permalink: /tutos/ecrire-premier-script-echo/
 tuto_id: "T.123.111"
+type: "tuto-isole"
+etape: 4021
 version: "normal"
 ua: "UA.123.11"
 nav_order: 2

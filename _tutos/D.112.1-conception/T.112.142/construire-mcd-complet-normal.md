@@ -4,7 +4,8 @@ layout: tuto
 slug: "construire-mcd-complet"
 permalink: /tutos/:slug/normal
 tuto_id: "T.112.142"
-type: "classique"
+type: "tuto-sequence"
+etape: 4001
 version: "normal"
 ua: "UA.112.14"
 nav_order: 9

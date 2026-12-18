@@ -4,6 +4,8 @@ layout: tuto
 slug: "veille-fonctions-templates-php"
 permalink: /tutos/:slug/
 tuto_id: "T.161.141"
+type: "tuto-isole"
+etape: 4080
 version: "normal"
 ua: "UA.161.14"
 nav_order: 1
