@@ -21,7 +21,7 @@ Créer le script `src/js/admin.js`, le relier à la vue des catégories, sélect
 
 ## 3. Fichiers de départ
 - `src/admin/categories/liste-template.php` — Vue contenant les boutons `.js-confirm-delete`.
-- `src/js/script.js` — Exemple de script client déjà créé en S7.
+- `src/js/script.js` ([voir sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-07/src/js/script.js)) — Exemple de script client déjà créé en S7.
 
 ## 4. Notions Essentielles
 
@@ -71,6 +71,7 @@ document.addEventListener('DOMContentLoaded', function () {
 ## 6. Bilan & Livrable
 - **Vous savez maintenant :** Sélectionner plusieurs éléments DOM avec `querySelectorAll()`, les parcourir avec `forEach()` et lire `data-confirm` via `getAttribute()`.
 - **Livrable réel :** `src/js/admin.js` et `src/admin/categories/liste-template.php`
+- **Solution formateur :** [`src/js/admin.js`]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/js/admin.js) · [`src/admin/categories/liste-template.php`]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/categories/liste-template.php)
 
 ## 7. Glossaire
 - **`querySelectorAll` :** Méthode DOM qui retourne tous les éléments correspondant à un sélecteur CSS.

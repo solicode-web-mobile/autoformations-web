@@ -92,6 +92,7 @@ console.log("Après échange :", essai);
 ## 5. Bilan & Livrable
 - **Vous savez maintenant :** Trouver l'index cible dans une portion de tableau et échanger deux éléments avec `temp`.
 - **Livrable réel :** `sandbox-js/tri.js` (et `comparer-echanger-elements-tableau.command.md` pour l'exécution Node.js).
+- **Solution formateur :** [Voir `sandbox-js/tri.js` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/sandbox-js/tri.js)
 
 ## 6. Glossaire
 - **Variable temporaire :** Variable provisoire (`temp`) qui évite de perdre une valeur lors d'un échange.

@@ -22,6 +22,11 @@ Pour ne pas mélanger les fichiers de consultation et les fichiers de gestion (C
 
 Dans ce tutoriel, vous allez regrouper les pages d'administration dans un dossier `admin/`.
 
+> **Dossier de départ (Sprint 07) :** Ce premier tutoriel de codage du Blog en S8 démarre à partir de l'état validé du **[Sprint 07 (`sprint-07/src/`)]({{ site.depot_imitation_url }}/tree/main/sprint-07/src)** ([dépôt Sprint 07 complet]({{ site.depot_imitation_url }}/tree/main/sprint-07)) :
+> - [`categories.php`]({{ site.depot_imitation_url }}/blob/main/sprint-07/src/categories.php)
+> - [`categories-template.php`]({{ site.depot_imitation_url }}/blob/main/sprint-07/src/categories-template.php)
+> - [`db.php`]({{ site.depot_imitation_url }}/blob/main/sprint-07/src/db.php)
+
 ## Partie 1 — Le problème : Les chemins relatifs
 
 Voici l'architecture que nous allons mettre en place pour gérer les catégories :
@@ -82,3 +87,9 @@ Fournissez **le lien vers ce dossier précis sur GitHub**.
 - Utiliser les chemins relatifs (`../../`) pour lier des fichiers placés dans des dossiers différents.
 
 Félicitations, vous maîtrisez maintenant les bases de l'architecture d'un projet Web PHP robuste !
+
+**Solution formateur (`sprint-08`) :**
+- [`src/admin/index.php`]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/index.php)
+- [`src/admin/css/admin-style.css`]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/css/admin-style.css)
+- [`src/admin/categories/liste.php`]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/categories/liste.php)
+- [Dossier complet `sprint-08/src/admin/`]({{ site.depot_imitation_url }}/tree/main/sprint-08/src/admin)

@@ -68,6 +68,7 @@ document.addEventListener('DOMContentLoaded', function () {
 ## 6. Bilan & Livrable
 - **Vous savez maintenant :** Intercepter un clic sur des liens HTML avec `addEventListener('click')`, confirmer avec `window.confirm()` et bloquer avec `event.preventDefault()`.
 - **Livrable réel :** `src/js/admin.js`
+- **Solution formateur :** [Voir `src/js/admin.js` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/js/admin.js)
 
 ## 7. Glossaire
 - **`window.confirm()` :** Boîte de dialogue du navigateur renvoyant `true` (OK) ou `false` (Annuler).

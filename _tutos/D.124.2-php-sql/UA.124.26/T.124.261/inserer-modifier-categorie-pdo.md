@@ -21,7 +21,7 @@ Connecter le contrôleur `form.php` à MySQL avec des requêtes préparées PDO 
 
 ## 3. Fichiers de départ
 - `src/admin/categories/form.php` — Contrôleur créé en `T.123.181`.
-- `src/database.sql` — Schéma de la table `categories` (`id`, `libelle`, `couleur`).
+- `src/database.sql` ([voir sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-07/src/database.sql)) — Schéma de la table `categories` (`id`, `libelle`, `couleur`).
 
 ## 4. Notions Essentielles
 
@@ -97,6 +97,7 @@ exit();
 ## 6. Bilan & Livrable
 - **Vous savez maintenant :** Précharger une ligne pour l'édition et écrire des requêtes `INSERT` et `UPDATE` sécurisées avec PDO.
 - **Livrable réel :** `src/admin/categories/form.php`
+- **Solution formateur :** [Voir `src/admin/categories/form.php` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/categories/form.php)
 
 ## 7. Glossaire
 - **`INSERT INTO` :** Requête SQL qui ajoute un nouvel enregistrement dans une table.

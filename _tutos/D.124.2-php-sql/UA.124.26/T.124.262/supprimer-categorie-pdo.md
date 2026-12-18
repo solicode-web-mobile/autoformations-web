@@ -69,6 +69,7 @@ if (isset($_GET['supprimer'])) {
 ## 6. Bilan & Livrable
 - **Vous savez maintenant :** Exécuter un `DELETE` préparé PDO depuis un paramètre `GET` et finaliser un module CRUD complet (*Create, Read, Update, Delete*).
 - **Livrable réel :** `src/admin/categories/liste.php` et `src/admin/categories/liste-template.php`
+- **Solution formateur :** [`src/admin/categories/liste.php`]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/categories/liste.php) · [`src/admin/categories/liste-template.php`]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/categories/liste-template.php)
 
 ## 7. Glossaire
 - **`DELETE FROM` :** Requête SQL qui supprime un enregistrement ciblé par `WHERE`.

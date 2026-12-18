@@ -13,6 +13,7 @@ production_url: https://solicode-web-mobile.github.io
 baseurl: /autoformations-web
 
 repository: solicode-web-mobile/autoformations-web
+depot_imitation_url: "https://github.com/labs-web/data-solution-n1"
 
 aux_links:
   "Solicode.co": https://solicode.co/

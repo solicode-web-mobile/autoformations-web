@@ -21,7 +21,7 @@ Afficher la liste des catégories dans un tableau HTML sémantique (`<table>`) p
 
 ## 3. Fichiers de départ
 - `src/admin/categories/liste-template.php` — Vue préparée lors de la création de l'espace Admin (`T.125.161`).
-- `src/admin/css/admin-style.css` — Feuille de style Admin incluant les classes `.table-admin`, `.bouton-enregistrer` et `.bouton-action`.
+- `src/admin/css/admin-style.css` ([voir sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/css/admin-style.css)) — Feuille de style Admin incluant les classes `.table-admin`, `.bouton-enregistrer` et `.bouton-action`.
 
 ## 4. Notions Essentielles
 
@@ -110,6 +110,7 @@ Si la liste est vide, l'attribut `colspan="4"` fusionne les 4 colonnes sur une s
 ## 6. Bilan & Livrable
 - **Vous savez maintenant :** Structurer un tableau HTML dynamique avec `<thead>`, `<tbody>`, `foreach` et `colspan`.
 - **Livrable réel :** `src/admin/categories/liste-template.php`
+- **Solution formateur :** [Voir `src/admin/categories/liste-template.php` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/categories/liste-template.php)
 
 ## 7. Glossaire
 - **Balise `<table>` :** Élément HTML dédié aux données structurées en lignes et colonnes.

@@ -86,6 +86,7 @@ Tester l'identifiant `$id` permet d'utiliser le même fichier HTML pour l'ajout 
 ## 6. Bilan & Livrable
 - **Vous savez maintenant :** Réutiliser une seule vue `<form>` pour la création et la modification avec `<select>` dynamique.
 - **Livrable réel :** `src/admin/categories/form-template.php`
+- **Solution formateur :** [Voir `src/admin/categories/form-template.php` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/categories/form-template.php)
 
 ## 7. Glossaire
 - **Balise `<select>` :** Champ HTML affichant une liste fermée de choix `<option>`.

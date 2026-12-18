@@ -68,6 +68,7 @@ node sandbox-js/tri.js
 ## 5. Bilan & Livrable
 - **Vous savez maintenant :** Trier une collection réelle en JavaScript avec le tri par sélection et en extraire un classement.
 - **Livrable réel :** `sandbox-js/tri.js` (et `synthese-classer-scores-podium.command.md` pour l'exécution Node.js).
+- **Solution formateur :** [Voir `sandbox-js/tri.js` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/sandbox-js/tri.js)
 
 ## 6. Glossaire
 - **Collection triée :** Tableau dont les éléments sont rangés selon un ordre précis.

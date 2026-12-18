@@ -58,6 +58,7 @@ La classe `bouton-supprimer` gère le style visuel rouge ; la classe `js-confirm
 ## 6. Bilan & Livrable
 - **Vous savez maintenant :** Stocker des données de comportement sur un élément HTML avec `data-*` et séparer le ciblage JS du style CSS.
 - **Livrable réel :** `src/admin/categories/liste-template.php`
+- **Solution formateur :** [Voir `src/admin/categories/liste-template.php` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/categories/liste-template.php)
 
 ## 7. Glossaire
 - **Attribut `data-*` :** Attribut HTML personnalisé qui associe une donnée cachée à une balise.

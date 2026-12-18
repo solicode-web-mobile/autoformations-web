@@ -68,6 +68,7 @@ node sandbox-js/tri.js
 ## 5. Bilan & Livrable
 - **Vous savez maintenant :** Orchestrer une boucle de tri par sélection complète et gérer deux ordres de classement.
 - **Livrable réel :** `sandbox-js/tri.js` (et `construire-tester-tri-selection.command.md` pour l'exécution Node.js).
+- **Solution formateur :** [Voir `sandbox-js/tri.js` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/sandbox-js/tri.js)
 
 ## 6. Glossaire
 - **Tri par sélection :** Algorithme qui choisit à chaque étape l'élément cible et le place au début de la zone non triée.

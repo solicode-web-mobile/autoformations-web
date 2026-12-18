@@ -139,6 +139,8 @@ To https://github.com/votre-compte/mon-blog.git
 **Vous avez réalisé :**  
 La synchronisation et la sauvegarde de vos commits locaux sur votre dépôt en ligne GitHub.
 
+- **Solution formateur (`sprint-08`) :** [Voir le dossier `sprint-08` sur GitHub]({{ site.depot_imitation_url }}/tree/main/sprint-08)
+
 **Vous savez maintenant :**
 * afficher les dépôts distants avec `git remote -v` ;
 * publier vos commits sur Internet avec `git push` ;

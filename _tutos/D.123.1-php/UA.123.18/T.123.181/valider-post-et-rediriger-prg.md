@@ -21,7 +21,7 @@ Créer le contrôleur PHP qui reçoit la soumission `$_POST` du formulaire caté
 
 ## 3. Fichiers de départ
 - `src/admin/categories/form-template.php` — Vue HTML contenant `nom_categorie`, `couleur_categorie` et `$erreur`.
-- `src/db.php` — Fichier de connexion PDO prêt à inclure.
+- `src/db.php` ([voir sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-07/src/db.php)) — Fichier de connexion PDO prêt à inclure.
 
 ## 4. Notions Essentielles
 
@@ -86,6 +86,7 @@ require 'form-template.php';
 ## 6. Bilan & Livrable
 - **Vous savez maintenant :** Nettoyer `$_POST`, afficher une erreur sans perdre les saisies et sécuriser l'envoi avec le pattern PRG.
 - **Livrable réel :** `src/admin/categories/form.php`
+- **Solution formateur :** [Voir `src/admin/categories/form.php` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/categories/form.php)
 
 ## 7. Glossaire
 - **Superglobale `$_POST` :** Tableau associatif PHP contenant les données envoyées par un formulaire en méthode `POST`.

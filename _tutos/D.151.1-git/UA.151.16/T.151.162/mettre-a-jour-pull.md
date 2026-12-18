@@ -136,6 +136,7 @@ La mise à jour de votre environnement de travail local avec les derniers change
 * pourquoi il faut toujours synchroniser son code avant de commencer à travailler ;
 * lancer la commande `git pull` ;
 * vérifier si votre projet est à jour ou si de nouveaux commits ont été appliqués.
+* **Solution formateur (`sprint-08`) :** [Voir le dossier `sprint-08` sur GitHub]({{ site.depot_imitation_url }}/tree/main/sprint-08)
 
 ## Glossaire
 

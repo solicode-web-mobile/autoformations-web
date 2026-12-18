@@ -21,7 +21,7 @@ Extraire toutes les catégories de la base MySQL dans l'espace Admin, compter le
 
 ## 3. Fichiers de départ
 - `src/admin/categories/liste.php` — Contrôleur créé lors de la séparation Public/Admin (`T.125.161`).
-- `src/db.php` — Connexion PDO prête à être incluse via `require_once '../../db.php'`.
+- `src/db.php` ([voir sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-07/src/db.php)) — Connexion PDO prête à être incluse via `require_once '../../db.php'`.
 
 ## 4. Notions Essentielles
 
@@ -73,6 +73,7 @@ require 'liste-template.php';
 ## 6. Bilan & Livrable
 - **Vous savez maintenant :** Combiner `LEFT JOIN`, `COUNT()`, `GROUP BY` et `ORDER BY ASC` en PDO.
 - **Livrable réel :** `src/admin/categories/liste.php`
+- **Solution formateur :** [Voir `src/admin/categories/liste.php` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/categories/liste.php)
 
 ## 7. Glossaire
 - **`LEFT JOIN` :** Jointure SQL qui garde toutes les lignes de la table de gauche même sans correspondance à droite.

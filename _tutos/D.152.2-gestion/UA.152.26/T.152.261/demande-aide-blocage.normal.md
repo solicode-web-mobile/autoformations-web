@@ -115,6 +115,8 @@ Le document Markdown `message-sos.md` comprenant :
 - [ ] La section des essais démontre que l'apprenant a cherché de manière autonome pendant 20 minutes.
 - [ ] Le document ne contient aucune capture d'écran.
 
+- **Solution formateur :** [Voir `docs/gestion/message-sos.md` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/docs/gestion/message-sos.md)
+
 ---
 
 ## 5. Glossaire

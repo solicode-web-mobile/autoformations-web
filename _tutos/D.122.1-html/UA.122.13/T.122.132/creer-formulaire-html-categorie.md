@@ -20,7 +20,7 @@ Créer la vue du formulaire HTML de création et d'édition des catégories avec
 
 ## 3. Fichiers de départ
 - `src/admin/categories/liste-template.php` — Modèle HTML Admin de référence pour reprendre la barre latérale et l'en-tête.
-- `src/admin/css/admin-style.css` — Feuille de style contenant `.carte-formulaire`, `.groupe-champ`, `.champ-texte` et `.alerte-erreur`.
+- `src/admin/css/admin-style.css` ([voir sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/css/admin-style.css)) — Feuille de style contenant `.carte-formulaire`, `.groupe-champ`, `.champ-texte` et `.alerte-erreur`.
 
 ## 4. Notions Essentielles
 
@@ -86,6 +86,7 @@ En cas d'erreur de validation ou en mode édition, l'attribut `value` réaffiche
 ## 6. Bilan & Livrable
 - **Vous savez maintenant :** Créer un formulaire HTML sémantique en `method="POST"` avec `required` et pré-remplissage protégé.
 - **Livrable réel :** `src/admin/categories/form-template.php`
+- **Solution formateur :** [Voir `src/admin/categories/form-template.php` sur GitHub]({{ site.depot_imitation_url }}/blob/main/sprint-08/src/admin/categories/form-template.php)
 
 ## 7. Glossaire
 - **Formulaire `POST` :** Méthode HTTP dédiée à l'envoi de données modifiant l'état du serveur.
