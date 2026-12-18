@@ -1,25 +1,15 @@
 ---
-title: "Trier les résultats SQL"
+title: Trier et grouper les résultats SQL
 layout: ua
-code: "UA.124.14"
-competence: "C.124"
-domaine: "D.124.1"
+code: UA.124.14
+competence: C.124
+domaine: D.124.1
 ordre: 4
 duree: 1
-objectif: >
-  Construire une requête permettant de trier les résultats selon une ou plusieurs colonnes.
-description: >
-  Utiliser la clause ORDER BY dans une requête SQL SELECT pour ordonner les résultats par ordre croissant (ASC) 
-  ou décroissant (DESC) selon des critères alphabétiques, chronologiques ou numériques.
+objectif: Compter les articles associés à chaque catégorie avec LEFT JOIN et GROUP BY puis trier la liste par libellé.
+description: Compter les articles par catégorie et trier avec ORDER BY.
 notions:
-  - "Clause ORDER BY"
-  - "Ordre croissant (ASC)"
-  - "Ordre décroissant (DESC)"
-  - "Tri sur chaînes de caractères (alphabétique)"
-  - "Tri sur dates et entiers"
-  - "Tri multi-colonnes"
-livrable: >
-  Requête SQL SELECT ordonnée affichant par exemple la liste des catégories triée par ordre alphabétique.
-travail_a_faire: >
-  Écrire et exécuter une requête SQL pour sélectionner et ordonner alphabétiquement la liste des catégories dans l'administration du Blog.
+  - Tri simple et multi-colonnes (ORDER BY ASC / DESC)
+livrable: src/admin/categories/liste.php
+travail_a_faire: Compter les articles associés à chaque catégorie avec LEFT JOIN et GROUP BY puis trier la liste par libellé.
 ---

@@ -1,25 +1,16 @@
 ---
-title: "Contrôler les données reçues"
+title: Contrôler les données reçues en $_POST
 layout: ua
-code: "UA.123.18"
-competence: "C.123"
-domaine: "D.123.1"
+code: UA.123.18
+competence: C.123
+domaine: D.123.1
 ordre: 8
 duree: 1
-objectif: >
-  Contrôler les données reçues afin de gérer les cas valides et invalides avant leur traitement.
-description: >
-  Intercepter les données envoyées par formulaire via la méthode HTTP POST et la superglobale $_POST.
-  Appliquer des règles de validation rigoureuses (champs obligatoires, format, nettoyage des espaces avec trim) 
-  et distinguer le traitement d'une soumission valide de la gestion des erreurs.
+objectif: Récupérer, nettoyer et valider les données envoyées en POST avant d'enregistrer ou rediriger en PRG.
+description: Valider le formulaire $_POST et rediriger en PRG.
 notions:
-  - "Méthode HTTP POST et superglobale $_POST"
-  - "Nettoyage des données (trim(), stripslashes())"
-  - "Validation de champs obligatoires (empty(), strlen())"
-  - "Gestion des messages d'erreur et retour utilisateur"
-  - "Distinction traitement valide vs formulaire rejeté"
-livrable: >
-  Script PHP de traitement de formulaire validant les données reçues et préparant leur insertion ou le retour d'erreurs.
-travail_a_faire: >
-  Traiter la soumission du formulaire d'ajout de catégorie en PHP, vérifier que le libellé n'est pas vide et conforme, et afficher un message d'erreur si la saisie est invalide.
+  - Contrôle et nettoyage des données de formulaire ($_POST)
+  - Sécurisation de l'affichage contre les failles XSS (htmlspecialchars)
+livrable: src/admin/categories/form.php
+travail_a_faire: Récupérer, nettoyer et valider les données envoyées en POST avant d'enregistrer ou rediriger en PRG.
 ---

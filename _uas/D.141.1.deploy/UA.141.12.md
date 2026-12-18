@@ -1,23 +1,21 @@
 ---
-title: "Déployer un site Web dynamique"
+title: Déployer l'application locale et sa base de données
 layout: ua
-code: "UA.141.12"
-competence: "C.141"
-domaine: "D.141.1"
+code: UA.141.12
+competence: C.141
+domaine: D.141.1
 ordre: 2
 duree: 1
-objectif: >
-  Exécuter du code PHP localement à l'aide d'un serveur web (Apache).
-description: >
-  L'apprenant démarre son environnement (ex: Laragon ou XAMPP), place le dossier de son projet dans le répertoire www (ou htdocs), et ouvre l'URL correspondante (http://localhost/projet). L'apprenant déploie les pages PHP de l'interface publique réalisées en S5.
+objectif: >-
+  Automatiser l'installation de la base de données locale, démarrer le serveur PHP et documenter la mise en route du
+  projet.
+description: Tester l'installation BDD (install.php) et le serveur local ; Vérifier les prérequis d'accès et rédiger src/README.md.
 notions:
-  - "Serveur Web"
-  - "Apache"
-  - "dossier public (htdocs/www)"
-  - "exécution côté serveur"
-  - "localhost"
-livrable: >
-  La page s'affiche correctement, c'est-à-dire sans afficher le code source PHP brut (signe que le serveur l'a interprété).
-travail_a_faire: >
-  Démarrer un environnement PHP et y accéder via localhost.
+  - Configuration d'un environnement PHP et serveur Web local
+  - Import de base de données et configuration du service MySQL local
+  - Vérification des prérequis locaux et diagnostic d'accès applicatif
+livrable: src/install.php, src/README.md
+travail_a_faire: >-
+  Automatiser l'installation de la base de données locale, démarrer le serveur PHP et documenter la mise en route du
+  projet.
 ---

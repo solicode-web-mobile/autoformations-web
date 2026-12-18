@@ -1,23 +1,21 @@
 ---
-title: "Organiser un traitement PHP complet"
+title: Organiser un traitement PHP complet et upload d'image
 layout: ua
-code: "UA.123.19"
-competence: "C.123"
-domaine: "D.123.1"
+code: UA.123.19
+competence: C.123
+domaine: D.123.1
 ordre: 9
 duree: 1
-objectif: >
-  Combiner variables, conditions, boucles, fonctions et données reçues afin de réaliser un traitement serveur cohérent.
-description: >
-  Ordonner l'ensemble des concepts de programmation serveur (réception des données d'un formulaire, validation, appel de fonctions métier, interaction BDD et redirection HTTP avec header) pour concevoir un flux de traitement complet (CRUD des articles).
+objectif: Construire le cycle complet création, édition, téléversement sécurisé d'image et suppression des articles.
+description: >-
+  Construire le formulaire article et enregistrer en PDO ; Sécuriser l'upload d'image avec $_FILES ; Conserver l'image
+  existante et supprimer un article.
 notions:
-  - "Flux de traitement serveur complet"
-  - "Combinaison variables, conditions, fonctions et requêtes"
-  - "Redirection HTTP (header('Location: ...')) et exit/die"
-  - "Message flash ou confirmation de traitement"
-  - "Cohérence et robustesse du traitement métier"
-livrable: >
-  Script PHP complet assurant le cycle d'ajout, modification ou suppression d'un article et redirigeant proprement vers la liste avec confirmation.
-travail_a_faire: >
-  Construire le script PHP de traitement d'un article : valider les données saisies, exécuter l'opération en base de données et rediriger l'administrateur vers la liste des articles.
+  - Contrôle et nettoyage des données de formulaire ($_POST)
+  - Fonctions PHP, paramètres, retour et portée locale
+  - Organisation d'un flux serveur complet et redirection HTTP
+livrable: >-
+  src/admin/articles/form.php, src/admin/articles/form-template.php, src/admin/articles/liste.php,
+  src/admin/articles/liste-template.php
+travail_a_faire: Construire le cycle complet création, édition, téléversement sécurisé d'image et suppression des articles.
 ---
